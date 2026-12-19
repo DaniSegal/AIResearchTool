@@ -17,6 +17,7 @@ store = ResearchStore()
 engine = ResearchEngine(store)
 
 ASK_PLACEHOLDER = "What do you want to research?"
+FINISHED_PLACEHOLDER = "This research is finished. Type to start a new one"  # each research starts fresh
 PLACEHOLDERS = {
     "plan_approval": "Suggest a change, or approve above",
     "answer": "Type your answer",
@@ -48,7 +49,7 @@ def send_action(research) -> str:
 def placeholder_for(research) -> str:
     action = send_action(research)
     if action == "start":
-        return ASK_PLACEHOLDER
+        return ASK_PLACEHOLDER if research is None else FINISHED_PLACEHOLDER
     if action == "busy":
         return PLACEHOLDERS["busy"]
     question = research.pending_question

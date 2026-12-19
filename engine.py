@@ -38,6 +38,17 @@ def progress_summary(research: ResearchState) -> str:
     )
 
 
+def manager_reply(history: list[dict]) -> str:
+    """The text of the manager's last message, if its last turn was text and not a tool call."""
+    last = history[-1] if history else {}
+    if last.get("role") != "assistant":
+        return ""
+    content = last.get("content", "")
+    if isinstance(content, str):
+        return content.strip()
+    return " ".join(part.get("text", "") for part in content if isinstance(part, dict)).strip()
+
+
 class ResearchEngine:
     def __init__(self, store: ResearchStore):
         self.store = store
@@ -151,6 +162,9 @@ class ResearchEngine:
             research.status = Status.waiting
         elif research.report:
             research.status = Status.done
+        elif reply := manager_reply(research.history):  # show the manager's own words, not a generic error
+            research.status = Status.failed
+            research.status_message = f"{reply}\n\nThis research ended without a report. {progress_summary(research)}"
         else:
             self._fail(research, "the manager stopped without a report or a question")
 

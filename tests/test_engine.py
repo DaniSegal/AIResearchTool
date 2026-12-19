@@ -200,6 +200,19 @@ async def test_no_report_and_no_question_fails(engine_under_test, monkeypatch):
     assert "without a report or a question" in research.status_message
 
 
+async def fake_replies_in_text(research):
+    reply = {"role": "assistant", "content": [{"type": "output_text", "text": "Which report do you mean?"}]}
+    return research.history + [reply]
+
+
+async def test_manager_text_reply_is_shown(engine_under_test, monkeypatch):
+    use_fake_manager(monkeypatch, fake_replies_in_text)
+    research = await create_and_run(engine_under_test, "summarize this report")
+    assert research.status == Status.failed
+    assert research.status_message.startswith("Which report do you mean?")
+    assert "ended without a report" in research.status_message
+
+
 async def test_cancel_stops_tools(engine_under_test, monkeypatch):
     use_fake_manager(monkeypatch, fake_asks_clarify)
     research = await create_and_run(engine_under_test, "req")
