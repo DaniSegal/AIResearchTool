@@ -1,0 +1,19 @@
+# Secret keys - never upload
+.env
+.env.*
+!.env.example
+
+# Python environment and cache
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Run logs (real runs we submit are copied to results/)
+logs/
+
+# Local tool settings, not part of the submission
+.claude/
+CLAUDE.md
+
+# Temporary lock files that Word creates while a document is open
+~$*
