@@ -3,7 +3,7 @@
 from agents import Agent, ModelSettings, Runner, WebSearchTool
 
 import config
-from contracts import SearchResult, SearchStatus, Source
+from contracts import MOCK_TITLE_PREFIX, SearchResult, SearchStatus, Source
 
 INSTRUCTIONS = """
 You are a research assistant. Search the web for the given term and write a concise
@@ -40,7 +40,7 @@ def mock_search(query: str) -> SearchResult:
         return SearchResult(query=query, status=SearchStatus.empty, summary="MOCK: nothing found.", sources=[])
     slug = "-".join(query.lower().split())
     sources = [
-        Source(source_id="", title=f"MOCK {name} on {query}", url=f"https://example.com/mock/{slug}-{name}", query=query)
+        Source(source_id="", title=f"{MOCK_TITLE_PREFIX} {name} on {query}", url=f"https://example.com/mock/{slug}-{name}", query=query)
         for name in ("one", "two")
     ]
     return SearchResult(query=query, status=SearchStatus.ok, summary=f"MOCK: findings about {query}.", sources=sources)

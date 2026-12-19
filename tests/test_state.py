@@ -37,7 +37,7 @@ def test_two_researches_stay_separate():
     first = store.create("one")
     second = store.create("two")
     first.findings.append(make_finding(1))
-    first.answers.append(Answer(question_id="q1", questions=["a?"], answer="b"))
+    first.answers.append(Answer(question_id="q1", questions=["a?"], answer="b", action="answer"))
     first.status = Status.done
     assert second.findings == []
     assert second.answers == []

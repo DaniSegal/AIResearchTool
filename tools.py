@@ -10,6 +10,7 @@ import config
 import planner
 import searcher
 import writer
+from citations import final_markdown
 from contracts import Question, QuestionKind, SearchResult, SearchStatus
 from state import ResearchState, Status
 from tool_log import log_tool_call
@@ -62,9 +63,13 @@ def build_writer_input(research: ResearchState) -> str:
     lines = [f"Research question: {research.plan.research_question}", f"User answers:\n{answers_text(research)}"]
     for finding in research.findings:
         if finding.status != SearchStatus.ok:
+            lines.append(f"Search without results: {finding.query} ({finding.status.value}) {finding.error}".strip())
             continue
         sources = ", ".join(f"[{source.source_id}] {source.title}" for source in finding.sources)
         lines.append(f"Search: {finding.query}\nSummary: {finding.summary}\nSources: {sources}")
+    for answer in research.answers:
+        if answer.action == "continue_with_assumptions":
+            lines.append(f"The user chose to continue with assumptions for: {' / '.join(answer.questions)}")
     return "\n\n".join(lines)
 
 
@@ -134,15 +139,15 @@ async def write_report(research: ResearchState, reason: str) -> str:
     if not output:
         research.current_step = "Writing the report"
         try:
-            research.report = await writer.write_report(build_writer_input(research))
+            report = await writer.write_report(build_writer_input(research))
         except Exception as problem:
             return finish(research, "write_report", reason, {}, f"ERROR: writer failed: {problem}")
-        output = json.dumps(
-            {
-                "short_summary": research.report.short_summary,
-                "follow_up_questions": research.report.follow_up_questions,
-            }
-        )
+        markdown, removed = final_markdown(research, report)
+        research.report = report.model_copy(update={"markdown_report": markdown})
+        result = {"short_summary": report.short_summary, "follow_up_questions": report.follow_up_questions}
+        if removed:
+            result["removed_citations"] = removed
+        output = json.dumps(result)
     return finish(research, "write_report", reason, {}, output)
 
 

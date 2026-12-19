@@ -1,6 +1,7 @@
 """Turn a ResearchState into text for the screen. No Gradio here."""
 
 import config
+from citations import markdown_link
 from contracts import QuestionKind
 from state import ResearchState, Status
 
@@ -111,13 +112,13 @@ def last_question_index(log_lines: list[dict]) -> int:
 def sources_message(research: ResearchState) -> dict:
     sources = research.all_sources()
     lines = [
-        f"[{source.source_id}] [{source.title}]({source.url})" + (" (MOCK)" if source.title.startswith("MOCK") else "")
+        f"[{source.source_id}] {markdown_link(source.title, source.url)}" + (" (MOCK)" if source.is_mock() else "")
         for source in sources
     ]
     return {
         "role": "assistant",
         "content": "\n\n".join(lines) or "No sources.",
-        "metadata": {"title": f"Sources ({len(sources)})", "status": "done"},
+        "metadata": {"title": f"All sources found ({len(sources)})", "status": "done"},
     }
 
 

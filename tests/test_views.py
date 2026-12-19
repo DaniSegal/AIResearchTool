@@ -87,7 +87,8 @@ def story():
 def test_chat_messages_tell_the_story():
     research, log = story()
     research.current_step = "Writing the report"
-    research.report = Report(short_summary="s", markdown_report="# Report", follow_up_questions=[])
+    research.report = Report(short_summary="s", markdown_report="# Report", follow_up_questions=[],
+                             assumptions=[], limitations=[], information_gaps=[])
     messages = views.chat_messages(research, log)
     texts = [(m["role"], m.get("metadata", {}).get("title"), m["content"]) for m in messages]
     assert texts[0] == ("user", None, "Compare <b>solar</b> and wind")
@@ -105,7 +106,7 @@ def test_chat_messages_tell_the_story():
     assert "`" not in plan["content"]
     assert messages[-3]["metadata"] == {"title": "Writing the report…", "status": "pending"}
     assert messages[-2]["content"] == "# Report"
-    assert messages[-1]["metadata"]["title"] == "Sources (1)" and "(MOCK)" in messages[-1]["content"]
+    assert messages[-1]["metadata"]["title"] == "All sources found (1)" and "(MOCK)" in messages[-1]["content"]
 
 
 def test_chat_messages_show_failure_and_continue_text():

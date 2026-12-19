@@ -18,3 +18,4 @@ MAX_MANAGER_TURNS = 20  # manager steps per run, until it stops or finishes
 MAX_AGENT_TURNS = 5  # steps for each inner agent (planner, searcher, writer)
 
 LOG_FOLDER = "logs"
+RESULTS_FOLDER = "results"  # exported evidence of runs

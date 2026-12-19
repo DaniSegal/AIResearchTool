@@ -5,33 +5,13 @@ from agents.exceptions import MaxTurnsExceeded
 
 import config
 import engine
-import planner
 import tools
-import writer
-from contracts import PlannedSearch, Plan, QuestionKind, Report
+from contracts import QuestionKind
+from fakes import FAKE_PLAN
 from engine import RejectedAction, ResearchEngine
 from state import Status
 from store import ResearchStore
 from tool_log import read_tool_log
-
-FAKE_PLAN = Plan(research_question="fake question", topics=["a"], searches=[PlannedSearch(query="q", reason="r")])
-FAKE_REPORT = Report(short_summary="fake summary", markdown_report="# fake", follow_up_questions=[])
-
-
-@pytest.fixture(autouse=True)
-def setup(monkeypatch, tmp_path):
-    monkeypatch.setattr(config, "SEARCH_MODE", "mock")
-    monkeypatch.setattr(config, "LOG_FOLDER", str(tmp_path))
-
-    async def fake_make_plan(request_text):
-        return FAKE_PLAN
-
-    async def fake_write_report(report_input):
-        return FAKE_REPORT
-
-    monkeypatch.setattr(planner, "make_plan", fake_make_plan)
-    monkeypatch.setattr(writer, "write_report", fake_write_report)
-
 
 def use_fake_manager(monkeypatch, fake):
     monkeypatch.setattr(engine, "run_manager", fake)

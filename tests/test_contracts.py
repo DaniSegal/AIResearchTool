@@ -50,5 +50,6 @@ def test_plan_rejects_missing_field():
 
 
 def test_report_validates():
-    report = Report(short_summary="Short", markdown_report="# Full", follow_up_questions=["More?"])
+    report = Report(short_summary="Short", markdown_report="# Full", follow_up_questions=["More?"],
+                    assumptions=[], limitations=[], information_gaps=[])
     assert report.follow_up_questions == ["More?"]

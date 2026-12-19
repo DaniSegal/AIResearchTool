@@ -4,28 +4,10 @@ import config
 import planner
 import tools
 import writer
-from contracts import PlannedSearch, Plan, QuestionKind, Report, SearchResult, SearchStatus
+from contracts import QuestionKind, SearchResult, SearchStatus
+from fakes import FAKE_PLAN, FAKE_REPORT
 from state import ResearchState, Status
 from tool_log import read_tool_log
-
-FAKE_PLAN = Plan(research_question="fake question", topics=["a"], searches=[PlannedSearch(query="q", reason="r")])
-FAKE_REPORT = Report(short_summary="fake summary", markdown_report="# fake", follow_up_questions=["next?"])
-
-
-@pytest.fixture(autouse=True)
-def setup(monkeypatch, tmp_path):
-    monkeypatch.setattr(config, "SEARCH_MODE", "mock")
-    monkeypatch.setattr(config, "LOG_FOLDER", str(tmp_path))
-
-    async def fake_make_plan(request_text):
-        return FAKE_PLAN
-
-    async def fake_write_report(report_input):
-        return FAKE_REPORT
-
-    monkeypatch.setattr(planner, "make_plan", fake_make_plan)
-    monkeypatch.setattr(writer, "write_report", fake_write_report)
-
 
 @pytest.fixture
 def research():
@@ -129,7 +111,9 @@ async def test_write_report_needs_ok_findings(approved):
     assert (await tools.write_report(approved, "why")).startswith("REFUSED")
     await tools.search_web(approved, "why", ["topic"])
     assert "fake summary" in await tools.write_report(approved, "why")
-    assert approved.report == FAKE_REPORT
+    assert approved.report.short_summary == "fake summary"
+    assert "[S99]" not in approved.report.markdown_report and "made-up one." in approved.report.markdown_report
+    assert approved.report.markdown_report.startswith("## Findings") and "## Sources" in approved.report.markdown_report
 
 
 async def test_every_call_is_logged(approved):

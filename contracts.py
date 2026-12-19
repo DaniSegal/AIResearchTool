@@ -18,11 +18,17 @@ class Plan(BaseModel):
     searches: list[PlannedSearch] = Field(description="Searches to run.")
 
 
+MOCK_TITLE_PREFIX = "MOCK"  # titles made by the mock search start with this
+
+
 class Source(BaseModel):
     source_id: str  # like "S1"
     title: str
     url: str
     query: str  # the search query it came from
+
+    def is_mock(self) -> bool:
+        return self.title.startswith(MOCK_TITLE_PREFIX)
 
 
 class SearchStatus(str, Enum):
@@ -43,6 +49,9 @@ class Report(BaseModel):
     short_summary: str = Field(description="A 2-3 sentence summary of the findings.")
     markdown_report: str = Field(description="The full report in markdown.")
     follow_up_questions: list[str] = Field(description="Topics to research next.")
+    assumptions: list[str] = Field(description="Assumptions made, one short sentence each.")
+    limitations: list[str] = Field(description="Limits of the research, one short sentence each.")
+    information_gaps: list[str] = Field(description="What could not be found or confirmed.")
 
 
 class QuestionKind(str, Enum):

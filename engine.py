@@ -7,6 +7,7 @@ from agents.exceptions import MaxTurnsExceeded
 
 import config
 from contracts import QuestionKind
+from evidence import save_state
 from manager import manager_agent
 from state import Answer, ResearchState, Status
 from store import ResearchStore
@@ -105,6 +106,7 @@ class ResearchEngine:
         task = self.tasks.get(research_id)
         if task:
             task.cancel()
+        save_state(research)
         return research
 
     def _open_question(self, research_id: str, question_id: str) -> ResearchState:
@@ -122,7 +124,7 @@ class ResearchEngine:
         # No await before this state change, so a double click cannot pass twice.
         question = research.pending_question
         research.answers.append(
-            Answer(question_id=question.question_id, questions=question.questions, answer=answer_text)
+            Answer(question_id=question.question_id, questions=question.questions, answer=answer_text, action=action)
         )
         research.pending_question = None
         research.status = Status.working
@@ -151,6 +153,7 @@ class ResearchEngine:
             finally:
                 research.current_step = ""
                 self.tasks.pop(research.research_id, None)
+                save_state(research)
         return research
 
     def _settle_status(self, research: ResearchState) -> None:

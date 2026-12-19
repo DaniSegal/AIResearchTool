@@ -19,6 +19,7 @@ class Answer(BaseModel):
     question_id: str
     questions: list[str]
     answer: str
+    action: str  # "answer", "approve_plan" or "continue_with_assumptions"
 
 
 class ResearchState(BaseModel):
