@@ -90,7 +90,20 @@ def export_run(research_id: str, name: str) -> Path:
     return folder
 
 
+def saved_runs() -> list[str]:
+    """One line per saved research, newest first: id, status and the start of the request."""
+    paths = sorted(Path(config.LOG_FOLDER).glob("*.state.json"), key=lambda path: path.stat().st_mtime, reverse=True)
+    lines = []
+    for path in paths:
+        state = json.loads(path.read_text(encoding="utf-8"))
+        lines.append(f"{state['research_id']}  {state['status']:<9}  {state['original_request'][:60]}")
+    return lines
+
+
 if __name__ == "__main__":
+    if len(sys.argv) == 1:
+        print("\n".join(saved_runs()) or "No saved runs yet.")
+        sys.exit("Usage: python evidence.py <research_id> <name>")
     if len(sys.argv) != 3:
         sys.exit("Usage: python evidence.py <research_id> <name>")
     try:
