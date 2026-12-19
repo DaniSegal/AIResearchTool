@@ -98,9 +98,16 @@ def test_ask_user_sets_waiting_and_blocks_second(research):
     assert ask(research).startswith("REFUSED")
 
 
-def test_ask_user_round_limit(research):
+def test_ask_user_round_limit_after_approval(approved):
+    approved.question_rounds = config.MAX_QUESTION_ROUNDS
+    assert "continue with stated assumptions" in ask(approved)
+    assert approved.status != Status.failed
+
+
+def test_ask_user_round_limit_without_approval_ends_research(research):
     research.question_rounds = config.MAX_QUESTION_ROUNDS
-    assert "question limit reached" in ask(research)
+    assert "the research ends" in ask(research)
+    assert research.status == Status.failed and "question limit" in research.status_message
 
 
 async def test_write_report_needs_ok_findings(approved):

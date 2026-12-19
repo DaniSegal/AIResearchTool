@@ -4,7 +4,7 @@ from agents import Agent, ModelSettings, RunContextWrapper
 from agents.agent import ToolsToFinalOutputResult
 
 import config
-from state import ResearchState
+from state import ResearchState, Status
 from tools import MANAGER_TOOLS
 
 INSTRUCTIONS = f"""
@@ -43,8 +43,8 @@ When to search again and when to stop
 - Then call write_report. After it succeeds, reply with one short sentence and stop.
 
 Using the answers
-- Put every answer into request_with_clarifications or constraints of plan_research,
-  so the plan, the searches and the report reflect it.
+- Clarifications before or during planning go into request_with_clarifications or constraints of plan_research.
+- A direction answer after findings: if it narrows inside the approved scope, run focused searches or write the report; if it really changes the scope, make a new plan and ask for approval.
 - If the user asks to continue with assumptions, write those assumptions into constraints.
 - Never ask again about something already answered. Never invent an answer. Silence is not approval.
 
@@ -55,11 +55,13 @@ Refusals and errors
 """
 
 
-def stop_when_question_pending(
+def should_stop(
     run_context: RunContextWrapper[ResearchState], tool_results: list
 ) -> ToolsToFinalOutputResult:
-    # Like StopAtTools(["ask_user"]), but a refused ask_user does not stop the run.
+    # Stop the run when the research is cancelled or failed, or waits for the user.
     research = run_context.context
+    if research.status in (Status.cancelled, Status.failed):
+        return ToolsToFinalOutputResult(is_final_output=True, final_output=f"Research {research.status.value}.")
     if research.pending_question:
         waiting_message = f"Waiting for the user to answer {research.pending_question.question_id}."
         return ToolsToFinalOutputResult(is_final_output=True, final_output=waiting_message)
@@ -72,5 +74,5 @@ manager_agent = Agent[ResearchState](
     tools=MANAGER_TOOLS,
     model=config.MODEL_NAME,
     model_settings=ModelSettings(parallel_tool_calls=False),  # one tool per step: no search beside a question
-    tool_use_behavior=stop_when_question_pending,
+    tool_use_behavior=should_stop,
 )

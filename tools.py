@@ -145,7 +145,12 @@ def ask_user(
     if not output and kind == QuestionKind.plan_approval and research.plan is None:
         output = "REFUSED: there is no plan to approve yet; call plan_research first."
     if not output and research.question_rounds >= config.MAX_QUESTION_ROUNDS:
-        output = "REFUSED: question limit reached; continue with stated assumptions or write the report."
+        if research.is_plan_approved():
+            output = "REFUSED: question limit reached; continue with stated assumptions or write the report."
+        else:
+            research.status = Status.failed
+            research.status_message = "the question limit was reached before the plan was approved"
+            output = "REFUSED: question limit reached before the plan was approved; the research ends."
     if not output:
         try:
             question = Question(
