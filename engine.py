@@ -39,12 +39,16 @@ class ResearchEngine:
     def __init__(self, store: ResearchStore):
         self.store = store
 
-    async def start(self, request: str) -> ResearchState:
+    def create(self, request: str) -> ResearchState:
         if not request.strip():
             raise RejectedAction("Write what you want to research.")
         research = self.store.create(request)
         research.history = [{"role": "user", "content": request}]
-        return await self._run(research)
+        research.status = Status.working
+        return research
+
+    async def run_new(self, research_id: str) -> ResearchState:
+        return await self._run(self.store.get(research_id))
 
     async def answer(self, research_id: str, question_id: str, text: str) -> ResearchState:
         if not text.strip():
