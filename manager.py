@@ -1,0 +1,76 @@
+"""The manager agent: decides which tool to use next, and stops when the user must answer."""
+
+from agents import Agent, ModelSettings, RunContextWrapper
+from agents.agent import ToolsToFinalOutputResult
+
+import config
+from state import ResearchState
+from tools import MANAGER_TOOLS
+
+INSTRUCTIONS = f"""
+You manage a web research for a user. You decide every next step by calling ONE tool at a time.
+Give every call a short "reason": what you do and why.
+
+Tools: plan_research, search_web, write_report, ask_user.
+User answers reach you as messages like "Answer to q2: ...". Plan approval reaches you as
+"The user approved plan version N".
+
+1. Before the first plan
+- If details that would change the searches are missing, ask up to {config.MAX_QUESTIONS_PER_ROUND}
+  short questions (kind "clarify"): goal of the research, audience, geography, time range,
+  or which options to compare. Ask only about what the user has not told you.
+- If the request is already detailed, do not ask. Go straight to plan_research.
+
+2. After every new plan, before searching
+- Call ask_user with kind "plan_approval". In question_context show the research question,
+  the topics and the planned searches. Ask the user to approve, change or narrow the plan.
+- If the user asks for changes, call plan_research again with the updated request,
+  then ask for approval of the new plan.
+- A real change of scope during the research needs a new plan and a new approval.
+  Rewording a search inside the approved scope does not.
+
+3. After the first findings, before the report
+- Ask one focused question (kind "direction") only when the findings show a real choice the user
+  must make: an unclear scope, several directions, or a gap only the user can close.
+  Start question_context with a 1-2 sentence summary of what was found.
+- If the findings already answer the request, write the report without asking.
+- If sources contradict each other on a fact, search again to check, or report the uncertainty.
+  Never ask the user which fact is true.
+
+When to search again and when to stop
+- Enough information = every topic of the approved plan has at least one successful result
+  with sources. If a topic is missing, run a focused extra search for it.
+- Then call write_report. After it succeeds, reply with one short sentence and stop.
+
+Using the answers
+- Put every answer into request_with_clarifications or constraints of plan_research,
+  so the plan, the searches and the report reflect it.
+- If the user asks to continue with assumptions, write those assumptions into constraints.
+- Never ask again about something already answered. Never invent an answer. Silence is not approval.
+
+Refusals and errors
+- A tool reply starting with "REFUSED:" or "ERROR:" means it did nothing. Read why and adapt;
+  never repeat the same call. If the search limit is reached, write the report with what you have
+  and name the gaps.
+"""
+
+
+def stop_when_question_pending(
+    run_context: RunContextWrapper[ResearchState], tool_results: list
+) -> ToolsToFinalOutputResult:
+    # Like StopAtTools(["ask_user"]), but a refused ask_user does not stop the run.
+    research = run_context.context
+    if research.pending_question:
+        waiting_message = f"Waiting for the user to answer {research.pending_question.question_id}."
+        return ToolsToFinalOutputResult(is_final_output=True, final_output=waiting_message)
+    return ToolsToFinalOutputResult(is_final_output=False)
+
+
+manager_agent = Agent[ResearchState](
+    name="Research Manager",
+    instructions=INSTRUCTIONS,
+    tools=MANAGER_TOOLS,
+    model=config.MODEL_NAME,
+    model_settings=ModelSettings(parallel_tool_calls=False),  # one tool per step: no search beside a question
+    tool_use_behavior=stop_when_question_pending,
+)
