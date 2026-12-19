@@ -16,12 +16,13 @@ from tool_log import log_tool_call
 
 FINISHED_STATUSES = (Status.cancelled, Status.failed, Status.done)
 
-# Shown right when the manager decides, because it tends to forget point C by then.
-NEXT_STEP_CHECK = (
-    "Before write_report, do the section 3 check. Ask a 'direction' question only if the user must choose: "
-    "the results split into directions and the user's goal needs one focus they have not given, or the "
-    "user left a choice open for later. Do not ask if the request already says what to cover or compare, "
-    "or if sources only disagree on facts (report the uncertainty instead)."
+# The point C rule. Used in the manager instructions AND in every search result,
+# because the manager tends to forget it by the time it decides.
+POINT_C_CHECK = (
+    "Before write_report, ask a 'direction' question only if the user must choose: the results split into "
+    "directions and the user's goal needs one focus they have not given, the scope is still unclear given "
+    "what was found, or the user left a choice open for later. Do not ask if the request already says what "
+    "to cover or compare, or if sources only disagree on facts (report the uncertainty instead)."
 )
 
 
@@ -117,7 +118,7 @@ async def search_web(research: ResearchState, reason: str, queries: list[str]) -
         for result in results:
             add_finding(research, result)
         research.search_count += len(queries)
-        output = json.dumps({"results": [search_report(result) for result in results], "next_step": NEXT_STEP_CHECK})
+        output = json.dumps({"results": [search_report(result) for result in results], "next_step": POINT_C_CHECK})
     return finish(research, "search_web", reason, {"queries": queries}, output)
 
 
