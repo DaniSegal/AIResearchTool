@@ -113,7 +113,8 @@ Researches are kept in memory while the app runs. A restart clears them, but the
 | `tools.py` | The 4 manager tools, the approval gate and the limits |
 | `planner.py`, `searcher.py`, `writer.py` | The Lab 4 agents, adapted |
 | `citations.py` | Checks citations and builds the report's sources and gaps |
-| `contracts.py`, `state.py` | Data models and the research state |
+| `contracts.py` | Tool inputs and outputs. `Plan` and `Report` extend Lab 4's `WebSearchPlan` and `ReportData` |
+| `state.py` | The research state |
 | `store.py` | The researches in memory, one lock each |
 | `tool_log.py`, `evidence.py` | Tool log, saved state and export of runs |
 | `config.py` | All settings and limits |

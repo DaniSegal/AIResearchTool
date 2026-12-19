@@ -7,12 +7,12 @@ from pydantic import BaseModel, Field, field_validator
 import config
 
 
-class PlannedSearch(BaseModel):
+class PlannedSearch(BaseModel):  # Lab 4 WebSearchItem
     query: str = Field(description="The web search query to run.")
     reason: str = Field(description="Why this search helps answer the question.")
 
 
-class Plan(BaseModel):
+class Plan(BaseModel):  # Lab 4 WebSearchPlan, extended with the research question and topics
     research_question: str = Field(description="The updated research question.")
     topics: list[str] = Field(description="Main topics the research will cover.")
     searches: list[PlannedSearch] = Field(description="Searches to run.")
@@ -45,7 +45,7 @@ class SearchResult(BaseModel):
     error: str = ""
 
 
-class Report(BaseModel):
+class Report(BaseModel):  # Lab 4 ReportData, extended with assumptions, limitations and gaps
     short_summary: str = Field(description="A 2-3 sentence summary of the findings.")
     markdown_report: str = Field(description="The full report in markdown.")
     follow_up_questions: list[str] = Field(description="Topics to research next.")
