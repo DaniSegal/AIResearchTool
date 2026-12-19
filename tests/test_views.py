@@ -165,12 +165,14 @@ def test_roadmap_html_boxes_and_escaping():
     research, log = story()
     research.current_step = "Searching the web · 2 queries"
     html = roadmap.roadmap_html(research, log)
-    for piece in (
-        "plan_research</code> · v2", "ask_user</code> · clarify · q1", "ask_user</code> · plan approval · q2",
-        "search_web</code> · 2 queries · 1 ok", "<code>you</code> · answered q1", "<code>you</code> · approved v2", "<code>you</code> · started",
-        "ask_user</code> · direction · q3", 'class="manager bad"', 'class="ask"', 'class="user"',
-        "Searching the web · 2 queries…", "rmspin",
-    ):
+    labels = [
+        ("plan_research", "v2"), ("ask_user", "clarify · q1"), ("ask_user", "plan approval · q2"),
+        ("search_web", "2 queries · 1 ok"), ("you", "answered q1"), ("you", "approved v2"), ("you", "started"),
+        ("ask_user", "direction · q3"),
+    ]
+    for name, rest in labels:
+        assert f'<code>{name}</code><span class="rest"> · {rest}</span>' in html
+    for piece in ('class="manager bad"', 'class="ask"', 'class="user"', "Searching the web · 2 queries…", "rmspin"):
         assert piece in html
     assert "<b>solar" not in html  # user text is escaped
     assert "&lt;b&gt;solar" in html

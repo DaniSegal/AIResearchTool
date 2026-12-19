@@ -21,12 +21,49 @@ PLACEHOLDERS = {
     "answer": "Type your answer",
     "busy": "Working…",
 }
+THEME = gr.themes.Soft(neutral_hue="slate", radius_size="lg")
+# Look: close to ChatGPT. Calm chat, your messages as bubbles, pill buttons, clear borders.
 CSS = """
 .gradio-container { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
-#center { max-width: 820px; margin: 0 auto; }
-#chat .message { padding: 4px 0; }
-#composer-row { align-items: center; }
-#stop-button { flex: 0 0 auto; }
+:root, .dark { --border-color-primary: rgba(148, 163, 184, 0.3); --line: rgba(148, 163, 184, 0.35); }
+#center { max-width: 800px; margin: 0 auto; padding-top: 8px; }
+
+#chat, #chat .wrapper, #chat .panel-wrap, #chat .message-row, #chat .bot.message {
+  background: transparent !important; border: none !important; box-shadow: none !important; }
+#chat .top-panel, #chat .message-buttons { display: none !important; }
+#chat .prose { font-size: 16px; line-height: 1.7; }
+#chat .user-row { justify-content: flex-end; }
+#chat .user.message { margin-left: auto; width: fit-content; max-width: 75%; border-radius: 22px !important;
+  background: rgba(148, 163, 184, 0.16) !important; padding: 10px 18px; }
+#chat .thought-group { border: 1px solid var(--line) !important; border-radius: 12px !important; }
+#chat .thought-group .title, #chat .thought-group .title * { font-size: 14px !important; }
+#chat .options { display: flex !important; gap: 8px; justify-content: flex-start !important; flex-wrap: wrap;
+  margin-left: 0 !important; padding-left: 0 !important; }
+#chat .options .option { width: auto !important; }
+#chat * { scrollbar-width: thin; scrollbar-color: rgba(148, 163, 184, 0.3) transparent; }
+#chat button.option { border-radius: 999px !important; border: 1px solid var(--line) !important;
+  background: transparent !important; padding: 7px 16px !important; font-size: 14px; transition: background 0.15s; }
+#chat button.option:hover { background: rgba(148, 163, 184, 0.14) !important; border-color: rgba(148, 163, 184, 0.6) !important; }
+
+#composer-row { align-items: center; gap: 8px; margin-top: 4px; }
+#composer textarea { border-radius: 26px !important; padding: 13px 20px !important; font-size: 15.5px;
+  border: 1px solid var(--line) !important; background: rgba(148, 163, 184, 0.08) !important; }
+#send-button { border-radius: 50% !important; width: 46px; height: 46px; min-width: 46px !important;
+  padding: 0 !important; font-size: 19px; flex: 0 0 46px; }
+#stop-button { border-radius: 999px !important; flex: 0 0 auto; border: 1px solid var(--line) !important; }
+
+#new-button { border-radius: 999px !important; border: 1px solid var(--line) !important;
+  background: transparent !important; font-weight: 500; }
+#new-button:hover { background: rgba(148, 163, 184, 0.12) !important; }
+.form:has(#research-list), #research-list, #research-list * { box-shadow: none !important; }
+.form:has(#research-list) { background: transparent !important; border: none !important; }
+#research-list, #research-list .wrap { background: transparent !important; border: none !important; gap: 2px;
+  padding: 0 !important; }
+#research-list input[type=radio] { display: none; }
+#research-list label { background: transparent !important; border: none !important; border-radius: 10px !important;
+  padding: 9px 12px !important; font-size: 14px; width: 100%; }
+#research-list label:hover { background: rgba(148, 163, 184, 0.1) !important; }
+#research-list label.selected { background: rgba(148, 163, 184, 0.18) !important; color: inherit !important; }
 """
 TICK_SECONDS = 0.8
 
@@ -194,8 +231,10 @@ with gr.Blocks(title="AIResearchTool") as ui:
     shown_question_id = gr.State("")  # the question on screen, so a late double click is rejected
 
     with gr.Sidebar(label="Researches", open=True, width=240):
-        new_button = gr.Button("New research", variant="secondary")
-        research_list = gr.Radio(label="Researches", choices=[], show_label=False, interactive=True)
+        new_button = gr.Button("+  New research", variant="secondary", elem_id="new-button")
+        research_list = gr.Radio(
+            label="Researches", choices=[], show_label=False, interactive=True, elem_id="research-list"
+        )
 
     with gr.Column(elem_id="center"):
         chat = gr.Chatbot(
@@ -207,7 +246,7 @@ with gr.Blocks(title="AIResearchTool") as ui:
                 show_label=False, placeholder=ASK_PLACEHOLDER, lines=1, max_lines=4, scale=8, elem_id="composer",
                 container=False,
             )
-            send_button = gr.Button("↑", variant="primary", scale=0, min_width=48)
+            send_button = gr.Button("↑", variant="primary", scale=0, min_width=46, elem_id="send-button")
             stop_button = gr.Button("Stop", visible=False, size="sm", scale=0, min_width=60, elem_id="stop-button")
 
     with gr.Sidebar(label="Roadmap", position="right", open=True, width=300):
@@ -234,5 +273,9 @@ with gr.Blocks(title="AIResearchTool") as ui:
 ui.queue(default_concurrency_limit=None)  # two tabs must not wait for each other
 
 
+def launch(**options) -> None:
+    ui.launch(theme=THEME, css=CSS, footer_links=[], **options)
+
+
 if __name__ == "__main__":
-    ui.launch(theme=gr.themes.Soft(neutral_hue="slate"), css=CSS, footer_links=[])
+    launch()
