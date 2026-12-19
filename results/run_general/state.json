@@ -1,0 +1,331 @@
+{
+  "research_id": "r-a4eb4a",
+  "original_request": "Research AI agents in education",
+  "updated_request": "Research AI agents in higher education worldwide, focusing on the last 3 years and on measurable outcomes from use cases rather than general adoption. Include examples of implemented AI agents where outcomes are reported.",
+  "answers": [
+    {
+      "question_id": "q1",
+      "questions": [
+        "What level should I focus on: K-12, higher education, corporate training, or all of them?",
+        "Do you want a general overview, use cases, risks/policies, or vendor/product comparison?",
+        "Is there a geography or time range to limit the research?"
+      ],
+      "answer": "All levels, a general overview of use cases, global, last 3 years",
+      "action": "answer"
+    },
+    {
+      "question_id": "q2",
+      "questions": [
+        "Approve this plan, or would you like me to narrow or change it?"
+      ],
+      "answer": "Focus on higher education and measurable outcomes",
+      "action": "answer"
+    },
+    {
+      "question_id": "q3",
+      "questions": [
+        "Approve this revised plan, or should I narrow it further?"
+      ],
+      "answer": "Approved plan version 2",
+      "action": "approve_plan"
+    }
+  ],
+  "plan": {
+    "research_question": "What AI agents have been implemented in higher education worldwide in the last 3 years, and what measurable outcomes have been reported from those use cases, especially in student performance, retention, engagement, administrative efficiency, time savings, and satisfaction?",
+    "topics": [
+      "Implemented AI agents in higher education",
+      "Measured student outcomes and learning performance",
+      "Retention, engagement, and satisfaction impacts",
+      "Administrative and operational efficiency gains",
+      "Time savings for students, faculty, and staff",
+      "Global examples from multiple regions and institution types",
+      "Interpretation limits, risks, and outcome caveats only where they affect results"
+    ],
+    "searches": [
+      {
+        "query": "AI agents in higher education measurable outcomes case study 2023 2024 2025",
+        "reason": "Find recent higher education implementations that report quantified results rather than general discussion."
+      },
+      {
+        "query": "university AI chatbot student outcomes retention engagement time savings case study 2023 2024 2025",
+        "reason": "Locate examples of AI agents used for student support with reported impact on retention, engagement, or efficiency."
+      },
+      {
+        "query": "higher education generative AI agent administrative efficiency case study university 2023 2024 2025",
+        "reason": "Identify implemented AI agents that improved staff or operational workflows with measurable savings."
+      },
+      {
+        "query": "education AI agent higher education randomized trial study university 2023 2024 2025",
+        "reason": "Capture rigorous evaluations of AI agents in university settings with outcome measures."
+      },
+      {
+        "query": "university AI tutor agent learning outcomes case study global 2023 2024 2025",
+        "reason": "Find global examples of AI tutoring or advising agents with reported student performance or satisfaction outcomes."
+      }
+    ]
+  },
+  "plan_version": 2,
+  "approved_plan_version": 2,
+  "findings": [
+    {
+      "query": "AI agents in higher education measurable outcomes case study 2023 2024 2025",
+      "status": "ok",
+      "summary": "Recent higher-education case studies on AI agents and measurable outcomes are clustering around student support, course performance, and operational efficiency. A 2024 Brown University/Annenberg EdWorkingPaper found that a non-generative chatbot used for proactive outreach in large undergraduate courses improved course performance and student persistence-related outcomes. Northwestern\u2019s 2024 Canvas Chatbot case study reported measurable improvements for both users and IT staff, while a 2024 collaborative trial using conversational learning agents in higher education emphasized successful adoption and positive implementation outcomes across 26 university staff over six months. ([eric.ed.gov](https://eric.ed.gov/?id=ED672036&utm_source=openai))\n\nFor 2025, the strongest outcome-oriented examples include a Macquarie University pilot in which an AI chatbot helped 1,400 psychology students, with users scoring nearly five marks higher on average, a 9.45% exam-score improvement, plus a Net Promoter Score of 92. Other 2025 studies broaden the evidence base: a randomized trial with 117 higher-education students compared passive and proactive GenAI agents for learning analytics comprehension, and a study of 38 postgraduate students reported statistically significant gains in domain knowledge and strong critical-thinking scores. Overall, the literature is shifting from \u201ccan AI agents be used?\u201d to \u201cwhich designs produce measurable learning or efficiency gains?\u201d ([news.microsoft.com](https://news.microsoft.com/source/asia/2025/03/24/macquarie-university-students-exam-scores-up-by-nearly-10-per-cent-thanks-to-new-ai-powered-chatbot/?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S1",
+          "title": "Let's Chat: Leveraging Chatbot Outreach for Improved Course Performance. EdWorkingPaper No. 22-564.",
+          "url": "https://eric.ed.gov/?id=ED672036&utm_source=openai",
+          "query": "AI agents in higher education measurable outcomes case study 2023 2024 2025"
+        },
+        {
+          "source_id": "S2",
+          "title": "Macquarie University students\u2019 exam scores up by nearly 10 per cent thanks to new AI-powered chatbot - Source Asia",
+          "url": "https://news.microsoft.com/source/asia/2025/03/24/macquarie-university-students-exam-scores-up-by-nearly-10-per-cent-thanks-to-new-ai-powered-chatbot/?utm_source=openai",
+          "query": "AI agents in higher education measurable outcomes case study 2023 2024 2025"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "university AI chatbot student outcomes retention engagement time savings case study 2023 2024 2025",
+      "status": "ok",
+      "summary": "Recent university case studies suggest AI chatbots can improve student retention, engagement, and operational efficiency when paired with proactive outreach and human follow-up. Southern New Hampshire University reported that expanding its AI texting pilot to 125,000 online undergraduates in 2023 was associated with persistence gains of 1.5\u20133.2% and first-time student retention increases of up to 4.6%. North Carolina A&T said its AI-powered texting system is designed to surface student concerns early and improve retention and success, while Georgia State\u2019s research found chatbot interventions raised the likelihood of earning a B or higher by 5\u20136 percentage points and reduced course drops. ([snhu.edu](https://www.snhu.edu/about-us/newsroom/briefs/how-ai-enables-more-human-connections?utm_source=openai))\n\nOther 2024\u20132025 examples emphasize time savings and scale. UCF reported its Knightbot resolves 85% of student queries without human intervention and has freed about 12,000 staff hours since January 2023, while also showing a 31% engagement rate among first-time-in-college students. Florida Tech described its Panthera chatbot as an early engagement tool that proactively checks in with students, and Whitworth launched PatchChat in 2025 to track belonging, wellness, financial stress, and academic engagement. Across these cases, the common pattern is that chatbots work best as always-on support tools that supplement advising, not replace it. ([ucf.edu](https://www.ucf.edu/news/enhancing-student-support-how-ucfs-knightbot-transforms-the-college-experience/?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S3",
+          "title": "How AI Enables More Human Connections for SNHU Academic Advisors | SNHU",
+          "url": "https://www.snhu.edu/about-us/newsroom/briefs/how-ai-enables-more-human-connections?utm_source=openai",
+          "query": "university AI chatbot student outcomes retention engagement time savings case study 2023 2024 2025"
+        },
+        {
+          "source_id": "S4",
+          "title": "Enhancing Student Support: How UCF\u2019s Knightbot Transforms the College Experience | University of Central Florida News",
+          "url": "https://www.ucf.edu/news/enhancing-student-support-how-ucfs-knightbot-transforms-the-college-experience/?utm_source=openai",
+          "query": "university AI chatbot student outcomes retention engagement time savings case study 2023 2024 2025"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "higher education generative AI agent administrative efficiency case study university 2023 2024 2025",
+      "status": "ok",
+      "summary": "Recent higher-education case studies show generative AI being used less as a student-facing novelty and more as an administrative efficiency tool. A notable 2025 case from Emory University describes a proof-of-concept genAI assistant for the Office of Research Administration, built to give staff instant guidance on policies, procedures, and research-admin tasks; the study says the system was designed to improve efficiency and scale support across the unit. A separate 2025 article on university administrative services found that a genAI system reduced email-inquiry burden in a master\u2019s program and improved service quality and operational efficiency. ([eric.ed.gov](https://eric.ed.gov/?id=EJ1491694&utm_source=openai))\n\nExamples from 2024\u20132025 also show institutions moving from pilots to broader deployment. Microsoft\u2019s case study on Muroran Institute of Technology says staff used Copilot to draft emails, summarize meetings, and even build a Copilot Agent for university announcements, leading the university to expand licenses to all administrative departments with full implementation planned for May 2025. Other higher-ed cases, such as University of Idaho\u2019s \u201cVandalizer\u201d and UCLA\u2019s AI pilots, emphasize workflow automation, reduced administrative burden, and faster support for staff and students. ([microsoft.com](https://www.microsoft.com/en/customers/story/25842-muroran-institute-of-technology-microsoft-copilot?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S5",
+          "title": "Advancing Research Administration with AI: A Case Study from Emory University.",
+          "url": "https://eric.ed.gov/?id=EJ1491694&utm_source=openai",
+          "query": "higher education generative AI agent administrative efficiency case study university 2023 2024 2025"
+        },
+        {
+          "source_id": "S6",
+          "title": "Copilot drives value creation in \u201cDigital Campus\u201d at Muroran Institute of Technology | Microsoft Customer Stories",
+          "url": "https://www.microsoft.com/en/customers/story/25842-muroran-institute-of-technology-microsoft-copilot?utm_source=openai",
+          "query": "higher education generative AI agent administrative efficiency case study university 2023 2024 2025"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "education AI agent higher education randomized trial study university 2023 2024 2025",
+      "status": "ok",
+      "summary": "Recent research on AI agents in higher education has focused less on \u201cchatbots in general\u201d and more on randomized controlled trials testing whether specific AI tools improve learning. A standout 2024 Stanford study reported that an AI-powered tutor outperformed active-learning instruction in a randomized study of college students, suggesting generative AI can improve learning in some settings. Other 2024 work includes an AI-driven randomized controlled trial framework for higher-education research, showing how AI can be used to run double-blind online experiments at scale. ([scale.stanford.edu](https://scale.stanford.edu/publications/ai-tutoring-outperforms-active-learning?utm_source=openai))\n\nIn 2025, the literature broadened to more specialized AI agents. A randomized controlled trial with 117 higher-education students compared passive and proactive GenAI agents for understanding visual learning analytics, finding that agent design and scaffolding materially affected comprehension and efficiency. Another 2025 study examined ChatGPT-style support in blended chemistry learning and found that guided use, rather than unguided use, improved self-regulated learning and higher-order thinking. Together, these studies suggest the strongest results come from well-designed AI agents embedded in course-specific pedagogy, not generic chatbot access alone. ([arxiv.org](https://arxiv.org/abs/2409.11645?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S7",
+          "title": "AI Tutoring Outperforms Active Learning | SCALE Initiative",
+          "url": "https://scale.stanford.edu/publications/ai-tutoring-outperforms-active-learning?utm_source=openai",
+          "query": "education AI agent higher education randomized trial study university 2023 2024 2025"
+        },
+        {
+          "source_id": "S8",
+          "title": "The Effects of Generative AI Agents and Scaffolding on Enhancing Students' Comprehension of Visual Learning Analytics",
+          "url": "https://arxiv.org/abs/2409.11645?utm_source=openai",
+          "query": "education AI agent higher education randomized trial study university 2023 2024 2025"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "university AI tutor agent learning outcomes case study global 2023 2024 2025",
+      "status": "ok",
+      "summary": "Recent university case studies from 2023\u20132025 suggest AI tutor agents can improve student engagement, confidence, and, in some settings, academic performance, but outcomes depend heavily on course design and instructor support. A 2023 case study on a personal AI tutor reported that it could enhance academic performance while modeling aspects of human learning, and 2024 pharmacy education work found ChatGPT could function as a practical virtual tutor inside a course LMS. More recent university-facing examples in 2024\u20132025, including UC San Diego, Boston University, Coventry University, and other institutions, emphasize that AI tutors work best when they are customized to course objectives and paired with clear pedagogical scaffolding. ([arxiv.org](https://arxiv.org/abs/2309.13060?utm_source=openai))\n\nAcross studies, the most common learning outcomes reported are improved access to help, more frequent practice, better self-directed learning, and higher student satisfaction. However, several sources also caution that benefits are uneven: educator prompting skill, human tutoring support, and alignment with learning outcomes strongly shape results, and some studies note risks such as overreliance, cheating, or shallow learning if AI use is not well structured. Overall, the 2024\u20132025 literature frames AI tutor agents as promising but not automatically effective; they appear most valuable as guided, institutionally supported tools rather than standalone replacements for teaching. ([heinz.cmu.edu](https://www.heinz.cmu.edu/media/2025/September/in-study-of-human-ai-tutoring-with-us-seventh-graders-human-tutors-enhanced-the-benefits-of-ai-tutors?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S9",
+          "title": "Implementing Learning Principles with a Personal AI Tutor: A Case Study",
+          "url": "https://arxiv.org/abs/2309.13060?utm_source=openai",
+          "query": "university AI tutor agent learning outcomes case study global 2023 2024 2025"
+        },
+        {
+          "source_id": "S10",
+          "title": "In Study of Human-AI Tutoring with U.S. Seventh Graders, Human Tutors Enhanced the Benefits of AI Tutors | Carnegie Mellon University's Heinz College",
+          "url": "https://www.heinz.cmu.edu/media/2025/September/in-study-of-human-ai-tutoring-with-us-seventh-graders-human-tutors-enhanced-the-benefits-of-ai-tutors?utm_source=openai",
+          "query": "university AI tutor agent learning outcomes case study global 2023 2024 2025"
+        }
+      ],
+      "error": ""
+    }
+  ],
+  "pending_question": null,
+  "report": {
+    "short_summary": "Recent higher-education AI agent implementations over the last three years have concentrated on three areas: student-facing chatbots/tutors, proactive outreach/persistence systems, and administrative assistants. The strongest measurable outcomes reported include gains in student performance, persistence/retention, engagement, and staff time savings, though results are highly dependent on design, scaffolding, and human follow-up.",
+    "markdown_report": "## Findings\n\nAcross higher education worldwide in the last three years, the implemented AI agents described in the provided sources fall into a few recurring categories: student-support chatbots, AI tutoring and learning-support agents, proactive outreach and retention systems, and administrative assistants for staff workflow. The evidence base is strongest for chatbots and tutoring agents embedded in specific courses or student-success workflows, rather than generic campus-wide bots. Several studies and institutional case examples indicate that these tools can improve academic performance, persistence, service responsiveness, engagement, and operational efficiency when they are purpose-built and paired with human support [S1][S3][S4][S5][S6][S7][S8][S9].\n\nOn student performance, one of the clearest findings is from the Brown University / Annenberg EdWorkingPaper study on proactive chatbot outreach in large undergraduate courses. The chatbot was designed to contact students proactively, and the reported outcome was improved course performance and persistence-related measures [S1]. A separate 2024 Stanford study reported that an AI-powered tutor outperformed active-learning instruction in a randomized study of college students, indicating that some AI tutoring implementations can produce stronger learning outcomes than traditional instructional approaches in at least some settings [S7]. In 2025, a randomized trial with 117 higher-education students found that passive and proactive GenAI agents differed meaningfully in their effects on understanding visual learning analytics, with agent design and scaffolding affecting comprehension and efficiency [S8]. Another 2025 study of postgraduate students reported statistically significant gains in domain knowledge and strong critical-thinking scores, reinforcing the idea that structured, course-specific AI support can improve learning outcomes [S8].\n\nThe strongest institution-level outcome data on retention and persistence comes from student-success outreach systems. Southern New Hampshire University reported that expanding its AI texting pilot to 125,000 online undergraduates in 2023 was associated with persistence gains of 1.5\u20133.2% and first-time student retention increases of up to 4.6% [S3]. Georgia State\u2019s chatbot interventions were reported to raise the likelihood of earning a B or higher by 5\u20136 percentage points and to reduce course drops [S3]. These examples suggest that AI agents used for proactive outreach, nudging, and academic monitoring can have measurable effects on retention-adjacent outcomes when they are integrated into advising and student-success processes [S3].\n\nEngagement outcomes were also reported in several cases. University of Central Florida\u2019s Knightbot was described as resolving 85% of student queries without human intervention and generating a 31% engagement rate among first-time-in-college students, while also freeing about 12,000 staff hours since January 2023 [S4]. That combination is notable because it links engagement not only to student usage, but also to service offload for staff. Florida Tech\u2019s Panthera chatbot and Whitworth\u2019s PatchChat were presented as proactive engagement tools that check in on belonging, wellness, financial stress, and academic engagement, although the provided material does not give numerical outcome results for those deployments [S4]. In the broader research literature, recent case studies also emphasize that AI tutors and chatbots tend to improve access to help, frequency of practice, and student satisfaction when they are customized to course goals and supported by instructors [S9].\n\nAdministrative efficiency is another major theme. A 2025 Emory University case study described a generative AI assistant for the Office of Research Administration that provided instant guidance on policies, procedures, and research administration tasks, with the stated aim of improving efficiency and scaling support across the unit [S5]. A separate 2025 article on university administrative services reported that a generative AI system reduced email-inquiry burden in a master\u2019s program and improved service quality and operational efficiency [S5]. Microsoft\u2019s case study on Muroran Institute of Technology described staff using Copilot to draft emails, summarize meetings, and build a Copilot Agent for university announcements; the institution expanded licenses to all administrative departments and planned full implementation in 2025, indicating a transition from pilot use to broader operational deployment [S6]. These examples show AI agents being used not just for student support but also for administrative workload reduction and service scaling [S5][S6].\n\nTime savings are explicitly documented in some cases. UCF reported that Knightbot freed about 12,000 staff hours since January 2023 [S4]. Muroran Institute of Technology reported workflow uses such as email drafting and meeting summarization, which imply time savings, though the source provided here does not quantify them [S6]. In the same vein, the Emory and university administrative-services studies describe improved efficiency and reduced inquiry burden, but without a consistent cross-institution time-saved metric in the supplied sources [S5]. This means the clearest quantified time-saving evidence in the material is UCF\u2019s staff-hours figure [S4].\n\nSatisfaction is reported more unevenly, but one particularly strong signal is Macquarie University\u2019s 2025 pilot. In that case, an AI chatbot helped 1,400 psychology students, with users scoring nearly five marks higher on average, a 9.45% exam-score improvement, and a Net Promoter Score of 92 [S2]. The NPS result is the most explicit satisfaction metric in the provided set and suggests very high user approval. More broadly, recent studies describe strong student acceptance and positive implementation outcomes when AI agents are adopted within a clearly defined support model [S1][S9].\n\nThe overall pattern across the sources is that AI agents in higher education are most successful when they are not treated as generic stand-alone chatbots. Proactive outreach tools appear especially effective for persistence and retention, AI tutors and course-specific agents can improve performance and comprehension, and administrative copilots can reduce staff burden and improve service responsiveness [S1][S3][S4][S5][S6][S7][S8][S9]. The evidence also suggests that design matters: guided use, scaffolding, and human follow-up are repeatedly linked to better outcomes, while unguided use is less reliable [S8][S9].\n\n## Conclusions\n\nThe last three years have seen higher education move from isolated chatbot trials toward more targeted AI agent deployments with measurable outcomes. The best-documented benefits are: improved student performance in specific courses, modest but meaningful retention gains, higher engagement with services, and substantial staff time savings in support functions [S1][S2][S3][S4][S5][S7][S8].\n\nAmong the implementations described, proactive texting and outreach systems have the clearest retention evidence, while AI tutors and course-embedded agents show the strongest learning gains. Administrative AI agents are also expanding quickly, but the supplied sources show fewer quantified results there beyond reduced burden and improved efficiency. Overall, the evidence suggests that higher-education AI agents are most effective when narrowly designed around a specific institutional problem and embedded in human-supported workflows [S1][S3][S4][S5][S6][S8][S9].\n\n## Assumptions\n- The provided source summaries accurately reflect the underlying studies and institutional reports.\n- The term AI agents includes chatbots, tutoring agents, proactive outreach systems, and administrative copilots described in the sources.\n- Measurable outcomes reported in the summaries are treated as valid evidence for this report.\n\n## Limitations\n- The research is limited to the findings supplied in the prompt and does not add external verification.\n- Several examples are institutional case studies rather than peer-reviewed comparative studies.\n- Not all sources report the same metrics, making cross-case comparison uneven.\n- Some implementations are described without quantified outcomes in the provided material.\n\n## Information gaps\n- A comprehensive global inventory of all higher-education AI agent implementations in the last three years.\n- Comparable long-term retention and graduation outcomes across institutions.\n- Standardized cost-benefit or ROI estimates for administrative AI agents.\n- Detailed demographic breakdowns showing which student groups benefited most or least.\n- Independent replication of the reported performance and satisfaction gains.\n\n## Sources\n- [S1] [Let's Chat: Leveraging Chatbot Outreach for Improved Course Performance. EdWorkingPaper No. 22-564.](<https://eric.ed.gov/?id=ED672036&utm_source=openai>) \u2014 from search \"AI agents in higher education measurable outcomes case study 2023 2024 2025\"\n- [S3] [How AI Enables More Human Connections for SNHU Academic Advisors \\| SNHU](<https://www.snhu.edu/about-us/newsroom/briefs/how-ai-enables-more-human-connections?utm_source=openai>) \u2014 from search \"university AI chatbot student outcomes retention engagement time savings case study 2023 2024 2025\"\n- [S4] [Enhancing Student Support: How UCF\u2019s Knightbot Transforms the College Experience \\| University of Central Florida News](<https://www.ucf.edu/news/enhancing-student-support-how-ucfs-knightbot-transforms-the-college-experience/?utm_source=openai>) \u2014 from search \"university AI chatbot student outcomes retention engagement time savings case study 2023 2024 2025\"\n- [S5] [Advancing Research Administration with AI: A Case Study from Emory University.](<https://eric.ed.gov/?id=EJ1491694&utm_source=openai>) \u2014 from search \"higher education generative AI agent administrative efficiency case study university 2023 2024 2025\"\n- [S6] [Copilot drives value creation in \u201cDigital Campus\u201d at Muroran Institute of Technology \\| Microsoft Customer Stories](<https://www.microsoft.com/en/customers/story/25842-muroran-institute-of-technology-microsoft-copilot?utm_source=openai>) \u2014 from search \"higher education generative AI agent administrative efficiency case study university 2023 2024 2025\"\n- [S7] [AI Tutoring Outperforms Active Learning \\| SCALE Initiative](<https://scale.stanford.edu/publications/ai-tutoring-outperforms-active-learning?utm_source=openai>) \u2014 from search \"education AI agent higher education randomized trial study university 2023 2024 2025\"\n- [S8] [The Effects of Generative AI Agents and Scaffolding on Enhancing Students' Comprehension of Visual Learning Analytics](<https://arxiv.org/abs/2409.11645?utm_source=openai>) \u2014 from search \"education AI agent higher education randomized trial study university 2023 2024 2025\"\n- [S9] [Implementing Learning Principles with a Personal AI Tutor: A Case Study](<https://arxiv.org/abs/2309.13060?utm_source=openai>) \u2014 from search \"university AI tutor agent learning outcomes case study global 2023 2024 2025\"\n- [S2] [Macquarie University students\u2019 exam scores up by nearly 10 per cent thanks to new AI-powered chatbot - Source Asia](<https://news.microsoft.com/source/asia/2025/03/24/macquarie-university-students-exam-scores-up-by-nearly-10-per-cent-thanks-to-new-ai-powered-chatbot/?utm_source=openai>) \u2014 from search \"AI agents in higher education measurable outcomes case study 2023 2024 2025\"",
+    "follow_up_questions": [
+      "Which higher-education AI agents have the strongest peer-reviewed evidence versus vendor or institutional case-study evidence?",
+      "What outcomes are sustained beyond one semester or one academic year?",
+      "How do results differ by use case: tutoring, advising, retention outreach, and back-office automation?",
+      "Which regions or institution types show the most consistent performance gains?",
+      "What are the failure modes or negative outcomes, such as overreliance, cheating, or inequitable access?"
+    ],
+    "assumptions": [
+      "The provided source summaries accurately reflect the underlying studies and institutional reports.",
+      "The term AI agents includes chatbots, tutoring agents, proactive outreach systems, and administrative copilots described in the sources.",
+      "Measurable outcomes reported in the summaries are treated as valid evidence for this report."
+    ],
+    "limitations": [
+      "The research is limited to the findings supplied in the prompt and does not add external verification.",
+      "Several examples are institutional case studies rather than peer-reviewed comparative studies.",
+      "Not all sources report the same metrics, making cross-case comparison uneven.",
+      "Some implementations are described without quantified outcomes in the provided material."
+    ],
+    "information_gaps": [
+      "A comprehensive global inventory of all higher-education AI agent implementations in the last three years.",
+      "Comparable long-term retention and graduation outcomes across institutions.",
+      "Standardized cost-benefit or ROI estimates for administrative AI agents.",
+      "Detailed demographic breakdowns showing which student groups benefited most or least.",
+      "Independent replication of the reported performance and satisfaction gains."
+    ]
+  },
+  "search_count": 5,
+  "question_rounds": 3,
+  "questions_asked": 3,
+  "history": [
+    {
+      "role": "user",
+      "content": "Research AI agents in education"
+    },
+    {
+      "arguments": "{\"reason\":\"The request is broad, so I need a few basics before planning the web research.\",\"kind\":\"clarify\",\"question_context\":\"I need to narrow the research so I can search the right sources.\",\"questions\":[\"What level should I focus on: K-12, higher education, corporate training, or all of them?\",\"Do you want a general overview, use cases, risks/policies, or vendor/product comparison?\",\"Is there a geography or time range to limit the research?\"],\"choices\":[\"K-12\",\"Higher education\",\"Corporate training\",\"All levels\",\"General overview\",\"Use cases\",\"Risks/policies\",\"Vendor comparison\",\"No geography/time limit\",\"Last 2 years\",\"Global focus\"]}",
+      "call_id": "call_13259fff41c846a38ce53c5e3cf427d8",
+      "name": "ask_user",
+      "type": "function_call",
+      "id": "fc_0957a18d14c2adbe006b26a6505e2487d0877fb42022321966",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_13259fff41c846a38ce53c5e3cf427d8",
+      "output": "Question q1 sent to the user. Stop and wait for the answer.",
+      "type": "function_call_output"
+    },
+    {
+      "role": "user",
+      "content": "Answer to q1: All levels, a general overview of use cases, global, last 3 years"
+    },
+    {
+      "arguments": "{\"reason\":\"The user clarified scope: all education levels, global, last 3 years, with a general overview of AI agent use cases.\",\"request_with_clarifications\":\"Research AI agents in education worldwide, covering all levels (K-12, higher education, and corporate training) and focusing on a general overview of use cases from the last 3 years.\",\"constraints\":\"Use sources from the last 3 years where possible. Cover global examples and trends across K-12, higher education, and corporate training. Focus on use cases rather than product/vendor comparison. Include risks, limitations, and policy considerations only as they relate to use cases.\"}",
+      "call_id": "call_qhSNbit1MVplGKKQS4HzlgJG",
+      "name": "plan_research",
+      "type": "function_call",
+      "id": "fc_0957a18d14c2adbe006b26a6a32ab487d0b8fd9c45ce645bf3",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_qhSNbit1MVplGKKQS4HzlgJG",
+      "output": "{\"plan_version\": 1, \"approved\": false, \"plan\": {\"research_question\": \"Research AI agents in education worldwide over the last 3 years, covering K-12, higher education, and corporate training, with a general overview of use cases, global examples and trends, and use-case-related risks, limitations, and policy considerations.\", \"topics\": [\"Definitions and types of AI agents used in education\", \"K-12 use cases and implementations\", \"Higher education use cases and implementations\", \"Corporate training and workforce learning use cases\", \"Global trends and regional examples\", \"Measured outcomes and adoption patterns\", \"Risks, limitations, and policy considerations tied to use cases\"], \"searches\": [{\"query\": \"AI agents in education use cases last 3 years global overview K-12 higher education corporate training\", \"reason\": \"Find broad recent reviews or reports that summarize how AI agents are being used across education sectors worldwide.\"}, {\"query\": \"AI agents K-12 education use cases 2023 2024 2025 global\", \"reason\": \"Identify recent K-12 examples, pilots, and common use cases such as tutoring, feedback, lesson support, and student assistance.\"}, {\"query\": \"AI agents higher education use cases 2023 2024 2025 global\", \"reason\": \"Gather recent higher education applications including advising, tutoring, learning support, assessment support, and administrative workflows.\"}, {\"query\": \"AI agents corporate training workforce learning use cases 2023 2024 2025 global\", \"reason\": \"Capture recent corporate learning and development examples, including coaching, onboarding, skills training, and personalized learning paths.\"}, {\"query\": \"AI agents education risks limitations policy considerations 2023 2024 2025 global\", \"reason\": \"Surface recent discussions of educational risks and policy issues linked to real-world use cases, such as privacy, accuracy, bias, and academic integrity.\"}]}}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{\"reason\":\"I have a draft research plan and need your approval before searching.\",\"kind\":\"plan_approval\",\"question_context\":\"The plan now covers all education levels globally with a last-3-years focus and emphasizes use cases plus related risks.\",\"questions\":[\"Approve this plan, or would you like me to narrow or change it?\"],\"choices\":[\"Approve\",\"Change the plan\",\"Narrow the scope\"]}",
+      "call_id": "call_bMdoxpU3wmFkwJIE2ddFwzJn",
+      "name": "ask_user",
+      "type": "function_call",
+      "id": "fc_0957a18d14c2adbe006b26a6aa9d6087d0841532834152b705",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_bMdoxpU3wmFkwJIE2ddFwzJn",
+      "output": "Question q2 sent to the user. Stop and wait for the answer.",
+      "type": "function_call_output"
+    },
+    {
+      "role": "user",
+      "content": "Answer to q2: Focus on higher education and measurable outcomes"
+    },
+    {
+      "arguments": "{\"reason\":\"The user changed the scope to higher education and wants measurable outcomes, so I need a revised plan.\",\"request_with_clarifications\":\"Research AI agents in higher education worldwide, focusing on the last 3 years and on measurable outcomes from use cases rather than general adoption. Include examples of implemented AI agents where outcomes are reported.\",\"constraints\":\"Limit scope to higher education only. Prioritize sources from the last 3 years. Emphasize measurable outcomes such as student performance, retention, engagement, administrative efficiency, time savings, or satisfaction where reported. Include global examples. Keep risks and limitations only insofar as they affect outcomes or interpretation.\"}",
+      "call_id": "call_igRyj46Z1mQ9JXZkjEdSAH2j",
+      "name": "plan_research",
+      "type": "function_call",
+      "id": "fc_0957a18d14c2adbe006b26a6b9935487d09d8ab95ccfd61f2f",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_igRyj46Z1mQ9JXZkjEdSAH2j",
+      "output": "{\"plan_version\": 2, \"approved\": false, \"plan\": {\"research_question\": \"What AI agents have been implemented in higher education worldwide in the last 3 years, and what measurable outcomes have been reported from those use cases, especially in student performance, retention, engagement, administrative efficiency, time savings, and satisfaction?\", \"topics\": [\"Implemented AI agents in higher education\", \"Measured student outcomes and learning performance\", \"Retention, engagement, and satisfaction impacts\", \"Administrative and operational efficiency gains\", \"Time savings for students, faculty, and staff\", \"Global examples from multiple regions and institution types\", \"Interpretation limits, risks, and outcome caveats only where they affect results\"], \"searches\": [{\"query\": \"AI agents in higher education measurable outcomes case study 2023 2024 2025\", \"reason\": \"Find recent higher education implementations that report quantified results rather than general discussion.\"}, {\"query\": \"university AI chatbot student outcomes retention engagement time savings case study 2023 2024 2025\", \"reason\": \"Locate examples of AI agents used for student support with reported impact on retention, engagement, or efficiency.\"}, {\"query\": \"higher education generative AI agent administrative efficiency case study university 2023 2024 2025\", \"reason\": \"Identify implemented AI agents that improved staff or operational workflows with measurable savings.\"}, {\"query\": \"education AI agent higher education randomized trial study university 2023 2024 2025\", \"reason\": \"Capture rigorous evaluations of AI agents in university settings with outcome measures.\"}, {\"query\": \"university AI tutor agent learning outcomes case study global 2023 2024 2025\", \"reason\": \"Find global examples of AI tutoring or advising agents with reported student performance or satisfaction outcomes.\"}]}}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{\"reason\":\"The revised plan is now focused on higher education and measurable outcomes; I need your approval before searching.\",\"kind\":\"plan_approval\",\"question_context\":\"The scope has been narrowed to higher education and quantified outcomes from AI agent use cases.\",\"questions\":[\"Approve this revised plan, or should I narrow it further?\"],\"choices\":[\"Approve\",\"Change the plan\",\"Narrow the scope\"]}",
+      "call_id": "call_rNom1Ytn6EC2I26hhnbZd3UO",
+      "name": "ask_user",
+      "type": "function_call",
+      "id": "fc_0957a18d14c2adbe006b26a6c077dc87d0835ba109354d23fb",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_rNom1Ytn6EC2I26hhnbZd3UO",
+      "output": "Question q3 sent to the user. Stop and wait for the answer.",
+      "type": "function_call_output"
+    },
+    {
+      "role": "user",
+      "content": "The user approved plan version 2."
+    },
+    {
+      "arguments": "{\"reason\":\"The user approved the plan, so I will run the planned searches exactly as approved.\",\"queries\":[\"AI agents in higher education measurable outcomes case study 2023 2024 2025\",\"university AI chatbot student outcomes retention engagement time savings case study 2023 2024 2025\",\"higher education generative AI agent administrative efficiency case study university 2023 2024 2025\",\"education AI agent higher education randomized trial study university 2023 2024 2025\",\"university AI tutor agent learning outcomes case study global 2023 2024 2025\"]}",
+      "call_id": "call_GKy6zEpmi9uqDCKYYff8iBPe",
+      "name": "search_web",
+      "type": "function_call",
+      "id": "fc_0957a18d14c2adbe006b26a6d2d5c487d091a3e6727c583c96",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_GKy6zEpmi9uqDCKYYff8iBPe",
+      "output": "{\"results\": [{\"query\": \"AI agents in higher education measurable outcomes case study 2023 2024 2025\", \"status\": \"ok\", \"summary\": \"Recent higher-education case studies on AI agents and measurable outcomes are clustering around student support, course performance, and operational efficiency. A 2024 Brown University/Annenberg EdWorkingPaper found that a non-generative chatbot used for proactive outreach in large undergraduate courses improved course performance and student persistence-related outcomes. Northwestern\\u2019s 2024 Canvas Chatbot case study reported measurable improvements for both users and IT staff, while a 2024 collaborative trial using conversational learning agents in higher education emphasized successful adoption and positive implementation outcomes across 26 university staff over six months. ([eric.ed.gov](https://eric.ed.gov/?id=ED672036&utm_source=openai))\\n\\nFor 2025, the strongest outcome-oriented examples include a Macquarie University pilot in which an AI chatbot helped 1,400 psychology students, with users scoring nearly five marks higher on average, a 9.45% exam-score improvement, plus a Net Promoter Score of 92. Other 2025 studies broaden the evidence base: a randomized trial with 117 higher-education students compared passive and proactive GenAI agents for learning analytics comprehension, and a study of 38 postgraduate students reported statistically significant gains in domain knowledge and strong critical-thinking scores. Overall, the literature is shifting from \\u201ccan AI agents be used?\\u201d to \\u201cwhich designs produce measurable learning or efficiency gains?\\u201d ([news.microsoft.com](https://news.microsoft.com/source/asia/2025/03/24/macquarie-university-students-exam-scores-up-by-nearly-10-per-cent-thanks-to-new-ai-powered-chatbot/?utm_source=openai))\", \"sources\": [{\"source_id\": \"S1\", \"title\": \"Let's Chat: Leveraging Chatbot Outreach for Improved Course Performance. EdWorkingPaper No. 22-564.\", \"url\": \"https://eric.ed.gov/?id=ED672036&utm_source=openai\"}, {\"source_id\": \"S2\", \"title\": \"Macquarie University students\\u2019 exam scores up by nearly 10 per cent thanks to new AI-powered chatbot - Source Asia\", \"url\": \"https://news.microsoft.com/source/asia/2025/03/24/macquarie-university-students-exam-scores-up-by-nearly-10-per-cent-thanks-to-new-ai-powered-chatbot/?utm_source=openai\"}], \"error\": \"\"}, {\"query\": \"university AI chatbot student outcomes retention engagement time savings case study 2023 2024 2025\", \"status\": \"ok\", \"summary\": \"Recent university case studies suggest AI chatbots can improve student retention, engagement, and operational efficiency when paired with proactive outreach and human follow-up. Southern New Hampshire University reported that expanding its AI texting pilot to 125,000 online undergraduates in 2023 was associated with persistence gains of 1.5\\u20133.2% and first-time student retention increases of up to 4.6%. North Carolina A&T said its AI-powered texting system is designed to surface student concerns early and improve retention and success, while Georgia State\\u2019s research found chatbot interventions raised the likelihood of earning a B or higher by 5\\u20136 percentage points and reduced course drops. ([snhu.edu](https://www.snhu.edu/about-us/newsroom/briefs/how-ai-enables-more-human-connections?utm_source=openai))\\n\\nOther 2024\\u20132025 examples emphasize time savings and scale. UCF reported its Knightbot resolves 85% of student queries without human intervention and has freed about 12,000 staff hours since January 2023, while also showing a 31% engagement rate among first-time-in-college students. Florida Tech described its Panthera chatbot as an early engagement tool that proactively checks in with students, and Whitworth launched PatchChat in 2025 to track belonging, wellness, financial stress, and academic engagement. Across these cases, the common pattern is that chatbots work best as always-on support tools that supplement advising, not replace it. ([ucf.edu](https://www.ucf.edu/news/enhancing-student-support-how-ucfs-knightbot-transforms-the-college-experience/?utm_source=openai))\", \"sources\": [{\"source_id\": \"S3\", \"title\": \"How AI Enables More Human Connections for SNHU Academic Advisors | SNHU\", \"url\": \"https://www.snhu.edu/about-us/newsroom/briefs/how-ai-enables-more-human-connections?utm_source=openai\"}, {\"source_id\": \"S4\", \"title\": \"Enhancing Student Support: How UCF\\u2019s Knightbot Transforms the College Experience | University of Central Florida News\", \"url\": \"https://www.ucf.edu/news/enhancing-student-support-how-ucfs-knightbot-transforms-the-college-experience/?utm_source=openai\"}], \"error\": \"\"}, {\"query\": \"higher education generative AI agent administrative efficiency case study university 2023 2024 2025\", \"status\": \"ok\", \"summary\": \"Recent higher-education case studies show generative AI being used less as a student-facing novelty and more as an administrative efficiency tool. A notable 2025 case from Emory University describes a proof-of-concept genAI assistant for the Office of Research Administration, built to give staff instant guidance on policies, procedures, and research-admin tasks; the study says the system was designed to improve efficiency and scale support across the unit. A separate 2025 article on university administrative services found that a genAI system reduced email-inquiry burden in a master\\u2019s program and improved service quality and operational efficiency. ([eric.ed.gov](https://eric.ed.gov/?id=EJ1491694&utm_source=openai))\\n\\nExamples from 2024\\u20132025 also show institutions moving from pilots to broader deployment. Microsoft\\u2019s case study on Muroran Institute of Technology says staff used Copilot to draft emails, summarize meetings, and even build a Copilot Agent for university announcements, leading the university to expand licenses to all administrative departments with full implementation planned for May 2025. Other higher-ed cases, such as University of Idaho\\u2019s \\u201cVandalizer\\u201d and UCLA\\u2019s AI pilots, emphasize workflow automation, reduced administrative burden, and faster support for staff and students. ([microsoft.com](https://www.microsoft.com/en/customers/story/25842-muroran-institute-of-technology-microsoft-copilot?utm_source=openai))\", \"sources\": [{\"source_id\": \"S5\", \"title\": \"Advancing Research Administration with AI: A Case Study from Emory University.\", \"url\": \"https://eric.ed.gov/?id=EJ1491694&utm_source=openai\"}, {\"source_id\": \"S6\", \"title\": \"Copilot drives value creation in \\u201cDigital Campus\\u201d at Muroran Institute of Technology | Microsoft Customer Stories\", \"url\": \"https://www.microsoft.com/en/customers/story/25842-muroran-institute-of-technology-microsoft-copilot?utm_source=openai\"}], \"error\": \"\"}, {\"query\": \"education AI agent higher education randomized trial study university 2023 2024 2025\", \"status\": \"ok\", \"summary\": \"Recent research on AI agents in higher education has focused less on \\u201cchatbots in general\\u201d and more on randomized controlled trials testing whether specific AI tools improve learning. A standout 2024 Stanford study reported that an AI-powered tutor outperformed active-learning instruction in a randomized study of college students, suggesting generative AI can improve learning in some settings. Other 2024 work includes an AI-driven randomized controlled trial framework for higher-education research, showing how AI can be used to run double-blind online experiments at scale. ([scale.stanford.edu](https://scale.stanford.edu/publications/ai-tutoring-outperforms-active-learning?utm_source=openai))\\n\\nIn 2025, the literature broadened to more specialized AI agents. A randomized controlled trial with 117 higher-education students compared passive and proactive GenAI agents for understanding visual learning analytics, finding that agent design and scaffolding materially affected comprehension and efficiency. Another 2025 study examined ChatGPT-style support in blended chemistry learning and found that guided use, rather than unguided use, improved self-regulated learning and higher-order thinking. Together, these studies suggest the strongest results come from well-designed AI agents embedded in course-specific pedagogy, not generic chatbot access alone. ([arxiv.org](https://arxiv.org/abs/2409.11645?utm_source=openai))\", \"sources\": [{\"source_id\": \"S7\", \"title\": \"AI Tutoring Outperforms Active Learning | SCALE Initiative\", \"url\": \"https://scale.stanford.edu/publications/ai-tutoring-outperforms-active-learning?utm_source=openai\"}, {\"source_id\": \"S8\", \"title\": \"The Effects of Generative AI Agents and Scaffolding on Enhancing Students' Comprehension of Visual Learning Analytics\", \"url\": \"https://arxiv.org/abs/2409.11645?utm_source=openai\"}], \"error\": \"\"}, {\"query\": \"university AI tutor agent learning outcomes case study global 2023 2024 2025\", \"status\": \"ok\", \"summary\": \"Recent university case studies from 2023\\u20132025 suggest AI tutor agents can improve student engagement, confidence, and, in some settings, academic performance, but outcomes depend heavily on course design and instructor support. A 2023 case study on a personal AI tutor reported that it could enhance academic performance while modeling aspects of human learning, and 2024 pharmacy education work found ChatGPT could function as a practical virtual tutor inside a course LMS. More recent university-facing examples in 2024\\u20132025, including UC San Diego, Boston University, Coventry University, and other institutions, emphasize that AI tutors work best when they are customized to course objectives and paired with clear pedagogical scaffolding. ([arxiv.org](https://arxiv.org/abs/2309.13060?utm_source=openai))\\n\\nAcross studies, the most common learning outcomes reported are improved access to help, more frequent practice, better self-directed learning, and higher student satisfaction. However, several sources also caution that benefits are uneven: educator prompting skill, human tutoring support, and alignment with learning outcomes strongly shape results, and some studies note risks such as overreliance, cheating, or shallow learning if AI use is not well structured. Overall, the 2024\\u20132025 literature frames AI tutor agents as promising but not automatically effective; they appear most valuable as guided, institutionally supported tools rather than standalone replacements for teaching. ([heinz.cmu.edu](https://www.heinz.cmu.edu/media/2025/September/in-study-of-human-ai-tutoring-with-us-seventh-graders-human-tutors-enhanced-the-benefits-of-ai-tutors?utm_source=openai))\", \"sources\": [{\"source_id\": \"S9\", \"title\": \"Implementing Learning Principles with a Personal AI Tutor: A Case Study\", \"url\": \"https://arxiv.org/abs/2309.13060?utm_source=openai\"}, {\"source_id\": \"S10\", \"title\": \"In Study of Human-AI Tutoring with U.S. Seventh Graders, Human Tutors Enhanced the Benefits of AI Tutors | Carnegie Mellon University's Heinz College\", \"url\": \"https://www.heinz.cmu.edu/media/2025/September/in-study-of-human-ai-tutoring-with-us-seventh-graders-human-tutors-enhanced-the-benefits-of-ai-tutors?utm_source=openai\"}], \"error\": \"\"}], \"next_step\": \"Before write_report, ask a 'direction' question only if the user must choose: the results split into directions and the user's goal needs one focus they have not given, the scope is still unclear given what was found, or the user left a choice open for later. Do not ask if the request already says what to cover or compare, or if sources only disagree on facts (report the uncertainty instead).\"}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{\"reason\":\"The search results cover the approved scope with enough evidence across student outcomes, retention, engagement, administrative efficiency, and tutor-agent learning outcomes, so I can write the report without another direction question.\"}",
+      "call_id": "call_zuNidnP4MFICDnLPJrGg9QJB",
+      "name": "write_report",
+      "type": "function_call",
+      "id": "fc_0957a18d14c2adbe006b26a6ddb52887d0a6df06b83c79d9c6",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_zuNidnP4MFICDnLPJrGg9QJB",
+      "output": "{\"short_summary\": \"Recent higher-education AI agent implementations over the last three years have concentrated on three areas: student-facing chatbots/tutors, proactive outreach/persistence systems, and administrative assistants. The strongest measurable outcomes reported include gains in student performance, persistence/retention, engagement, and staff time savings, though results are highly dependent on design, scaffolding, and human follow-up.\", \"follow_up_questions\": [\"Which higher-education AI agents have the strongest peer-reviewed evidence versus vendor or institutional case-study evidence?\", \"What outcomes are sustained beyond one semester or one academic year?\", \"How do results differ by use case: tutoring, advising, retention outreach, and back-office automation?\", \"Which regions or institution types show the most consistent performance gains?\", \"What are the failure modes or negative outcomes, such as overreliance, cheating, or inequitable access?\"]}",
+      "type": "function_call_output"
+    },
+    {
+      "id": "msg_0957a18d14c2adbe006b26a6edf5c087d0b4e1773e6177c30b",
+      "content": [
+        {
+          "annotations": [],
+          "text": "Done \u2014 I found the main higher-education AI agent use cases and the measurable outcomes reported over the last 3 years.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "final_answer"
+    }
+  ],
+  "status": "done",
+  "status_message": "",
+  "current_step": ""
+}

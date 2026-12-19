@@ -1,0 +1,250 @@
+{
+  "research_id": "r-3a651a",
+  "original_request": "Compare the cost per kW and payback time of home solar panels vs small wind turbines in Germany, 2023\u20132025, for homeowners.",
+  "updated_request": "Compare home solar panels vs small wind turbines in Germany for homeowners, focusing on cost per kW and payback time using 2023\u20132025 evidence.",
+  "answers": [
+    {
+      "question_id": "q1",
+      "questions": [
+        "Approve this plan, or would you like me to narrow or change it?"
+      ],
+      "answer": "Approved plan version 1",
+      "action": "approve_plan"
+    }
+  ],
+  "plan": {
+    "research_question": "Compare residential solar PV and small wind turbines in Germany for homeowners, focusing on installed cost per kW and payback time using 2023\u20132025 evidence, including likely incentives or tariffs and explicit payback assumptions.",
+    "topics": [
+      "Germany residential solar PV market costs in 2023\u20132025",
+      "Germany small wind turbine costs for homeowners in 2023\u20132025",
+      "Installed cost per kW comparison",
+      "Payback time calculation assumptions",
+      "German incentives, feed-in tariffs, and tax treatment affecting payback",
+      "Homeowner suitability factors and typical system sizes"
+    ],
+    "searches": [
+      {
+        "query": "Germany residential solar PV installed cost per kW 2024 homeowners payback feed in tariff",
+        "reason": "Find current German home solar pricing and expected payback benchmarks from 2023\u20132025 sources."
+      },
+      {
+        "query": "Germany small wind turbine residential installed cost per kW 2024 homeowners payback",
+        "reason": "Find installed cost and payback estimates for small wind systems aimed at homeowners in Germany."
+      },
+      {
+        "query": "Germany solar PV feed in tariff 2023 2024 2025 residential self consumption incentives",
+        "reason": "Identify incentives and tariff rules that affect solar payback calculations for German homeowners."
+      },
+      {
+        "query": "Germany small wind turbine incentives feed in tariff 2023 2024 2025 residential",
+        "reason": "Check whether any incentives or tariff structures apply to small wind and influence payback."
+      },
+      {
+        "query": "Germany residential solar panels cost per kW vs small wind turbine cost per kW payback study 2023 2025",
+        "reason": "Look for comparative studies or market analyses directly comparing the two technologies for homeowners."
+      }
+    ]
+  },
+  "plan_version": 1,
+  "approved_plan_version": 1,
+  "findings": [
+    {
+      "query": "Germany residential solar PV installed cost per kW 2024 homeowners payback feed in tariff",
+      "status": "ok",
+      "summary": "In Germany, 2024 residential rooftop solar PV typically cost about **\u20ac1,100\u2013\u20ac1,500 per kWp installed** for an average home system, with many market references clustering around **\u20ac1,200\u2013\u20ac1,300/kWp** before or after small variations for roof complexity and installer pricing. For a common 5\u201310 kWp system, that implies roughly **\u20ac5,500\u2013\u20ac15,000** total installed cost. Fraunhofer ISE\u2019s 2024 analysis also indicates rooftop PV system costs in the 3\u201310 kWp range around **\u20ac900\u2013\u20ac1,300/kWp**, reinforcing that residential systems were generally well below utility-scale cost levels. ([co2online.de](https://www.co2online.de/modernisieren-und-bauen/photovoltaik/kosten-und-finanzierung/?utm_source=openai))\n\nPayback depends heavily on self-consumption, household electricity price, system size, and whether a battery is included. In 2024, German households commonly paid around **25\u201336 ct/kWh** for electricity, while feed-in compensation for small rooftop systems was around **8 ct/kWh**; Bundesnetzagentur\u2019s 2024 rooftop auction ceiling was **10.50 ct/kWh**, with actual auction clearing prices for building PV lower than that. Fraunhofer ISE estimated PV electricity generation costs for small systems at roughly **6.3\u201310.6 ct/kWh in southern Germany** and **8.7\u201314.4 ct/kWh in northern Germany**, suggesting payback periods can be attractive when a large share of output offsets retail power purchases. In practice, many homeowner payback estimates land around **8\u201315 years** without a battery, but that range varies widely by usage and financing. ([freiburg.de](https://www.freiburg.de/pb/site/Freiburg/get/params_E2072561225/1368258/1_Wirtschaftlichkeit_V8_Okt24_Web-barrierefrei.pdf?utm_source=openai#page=1))",
+      "sources": [
+        {
+          "source_id": "S1",
+          "title": "Solaranlage: Kosten & Finanzierung 2026 | co2online",
+          "url": "https://www.co2online.de/modernisieren-und-bauen/photovoltaik/kosten-und-finanzierung/?utm_source=openai",
+          "query": "Germany residential solar PV installed cost per kW 2024 homeowners payback feed in tariff"
+        },
+        {
+          "source_id": "S2",
+          "title": "Sch\u00fctze ich mit einer PV-Anlage das Klima?",
+          "url": "https://www.freiburg.de/pb/site/Freiburg/get/params_E2072561225/1368258/1_Wirtschaftlichkeit_V8_Okt24_Web-barrierefrei.pdf?utm_source=openai#page=1",
+          "query": "Germany residential solar PV installed cost per kW 2024 homeowners payback feed in tariff"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "Germany small wind turbine residential installed cost per kW 2024 homeowners payback",
+      "status": "ok",
+      "summary": "For Germany, recent German-language sources put **residential small wind turbines** at roughly **\u20ac3,000\u2013\u20ac10,000 per kW installed**, with many practical examples clustering around **\u20ac5,000 per kW** for a turnkey small wind system. That means a typical **5 kW** home turbine is often quoted around **\u20ac25,000\u2013\u20ac30,000** installed, though tower/foundation, permitting, and site-specific work can push costs higher. ([adac.de](https://www.adac.de/rund-ums-haus/energie/versorgung/windkraftanlage-privat/?utm_source=openai))\n\nPayback is highly site-dependent and usually only works at **very windy locations** with good tower height, low turbulence, and high self-consumption. German sources commonly say small residential wind systems often have **long payback periods of 15+ years**, and in many cases they are not economical for typical single-family homes unless the site is unusually favorable. One guide gives an example of **financial payback only at a wind-rich site**, while another says a 5 kW system can take **15 or more years** to amortize. ([adac.de](https://www.adac.de/rund-ums-haus/energie/versorgung/windkraftanlage-privat/?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S3",
+          "title": "Windkraftanlage f\u00fcr privat: Lohnt sie sich zu Hause oder im Garten?",
+          "url": "https://www.adac.de/rund-ums-haus/energie/versorgung/windkraftanlage-privat/?utm_source=openai",
+          "query": "Germany small wind turbine residential installed cost per kW 2024 homeowners payback"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "Germany solar PV feed in tariff 2023 2024 2025 residential self consumption incentives",
+      "status": "ok",
+      "summary": "Germany\u2019s residential solar PV support in 2023\u20132025 is mainly governed by the EEG feed-in tariff system plus self-consumption rules. For small rooftop systems, the Bundesnetzagentur\u2019s archived tariff tables show that the \u201canzulegender Wert\u201d for new installations changed over time: for 2023 in-service systems it was 5.97 ct/kWh; for systems commissioned from Jan. 1 to May 15, 2024 it was 5.88 ct/kWh; and for systems commissioned from May 16 to Dec. 31, 2024 it rose to 7.35 ct/kWh after the Solar Package I changes. The tariff level depends on commissioning date and system size, not just the calendar year. ([bundesnetzagentur.de](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EEG_Foerderung/Archiv_VergSaetze/start.html?utm_source=openai))\n\nFor homeowners, self-consumption is generally more attractive than exporting all power, because Germany has eliminated the former EEG levy on self-consumed electricity and the Bundesnetzagentur states that self-supply with surplus feed-in can be done without EEG surcharge. In practice, households can either consume most PV output onsite and sell only surplus, or opt for full feed-in where eligible. Solar Package I, effective May 16, 2024, also expanded support for municipal/tenant electricity and related rooftop arrangements, while the feed-in tariff remains the core incentive for exported electricity. ([bundesnetzagentur.de](https://www.bundesnetzagentur.de/899824?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S4",
+          "title": "Bundesnetzagentur - Archivierte EEG-Verg\u00fctungss\u00e4tze",
+          "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EEG_Foerderung/Archiv_VergSaetze/start.html?utm_source=openai",
+          "query": "Germany solar PV feed in tariff 2023 2024 2025 residential self consumption incentives"
+        },
+        {
+          "source_id": "S5",
+          "title": "Bundesnetzagentur - Ehemalige EEG-Umlagepflichten und Leitf\u00e4den zur Eigenversorgung",
+          "url": "https://www.bundesnetzagentur.de/899824?utm_source=openai",
+          "query": "Germany solar PV feed in tariff 2023 2024 2025 residential self consumption incentives"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "Germany small wind turbine incentives feed in tariff 2023 2024 2025 residential",
+      "status": "ok",
+      "summary": "Germany\u2019s support for small wind turbines is mostly tied to the Renewable Energy Act (EEG) framework, but it is not a simple \u201csmall residential wind turbine feed-in tariff\u201d system. Germany generally pays renewable generators a guaranteed feed-in payment or market premium for a fixed support period, historically around 20 years, and larger wind projects have increasingly shifted to auction-based support rather than fixed tariffs. For onshore wind, the current support mechanism under EEG 2023 remained in force through 2024, with the European Commission approving the EEG 2023 framework through 31 December 2026. ([cleanenergywire.org](https://www.cleanenergywire.org/factsheets/qa-how-will-germany-support-expansion-renewables-future?utm_source=openai))\n\nFor residential or very small turbines, the practical picture is more limited: they are usually treated differently from utility-scale wind farms, and incentives depend on installation size, grid connection, and whether the system is treated as self-consumption, direct marketing, or an EEG-supported plant. Germany\u2019s 2025 policy discussions focused more on changing support for renewables at times of negative power prices, with small systems often carved out from those restrictions. If you are looking at a home-scale turbine for 2023\u20132025, the key issue is usually not a special \u201cresidential wind subsidy,\u201d but whether the turbine qualifies for EEG remuneration and local permitting rules. ([cleanenergywire.org](https://www.cleanenergywire.org/factsheets/qa-how-will-germany-support-expansion-renewables-future?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S6",
+          "title": "Q&A: How will Germany support the expansion of renewables in future? | Clean Energy Wire",
+          "url": "https://www.cleanenergywire.org/factsheets/qa-how-will-germany-support-expansion-renewables-future?utm_source=openai",
+          "query": "Germany small wind turbine incentives feed in tariff 2023 2024 2025 residential"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "Germany residential solar panels cost per kW vs small wind turbine cost per kW payback study 2023 2025",
+      "status": "ok",
+      "summary": "Fraunhofer ISE\u2019s 2024 German cost study is the most useful benchmark here. It estimates **small rooftop PV systems (<30 kWp)** at about **1,000\u20132,000 EUR/kWp** in Germany, with corresponding LCOE of **6.3\u201310.6 ct/kWh in southern Germany** and **8.7\u201314.4 ct/kWh in northern Germany**. The same study gives **onshore wind** at roughly **1,300\u20131,900 EUR/kW** and LCOE of **4.3\u20139.2 ct/kWh**, but that is for utility-scale onshore wind, not residential small wind turbines. ([ise.fraunhofer.de](https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/EN2024_ISE_Study_Levelized_Cost_of_Electricity_Renewable_Energy_Technologies.pdf?trk=public_post_comment-text&utm_source=openai#page=19))\n\nFor **residential small wind turbines**, high-quality Germany-specific cost-per-kW and payback studies are much harder to find, and the economics are usually much worse than rooftop PV because small wind has lower capacity factors, higher siting constraints, and more variable output. In contrast, PV prices for German rooftop systems have continued to fall; Fraunhofer\u2019s 2025 \u201cRecent Facts about Photovoltaics in Germany\u201d notes rooftop system prices for 10\u2013100 kWp and shows continued cost declines through 2023. For a practical Germany 2023\u20132025 comparison, the literature strongly favors rooftop solar over small wind for typical homes, with payback usually far more favorable for PV than for small turbines. ([ise.fraunhofer.de](https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/recent-facts-about-photovoltaics-in-germany.pdf?trk=public_post_comment-text&utm_source=openai#page=9))",
+      "sources": [
+        {
+          "source_id": "S7",
+          "title": "Study: Levelized Cost of Electricity- Renewable Energy Technologies",
+          "url": "https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/EN2024_ISE_Study_Levelized_Cost_of_Electricity_Renewable_Energy_Technologies.pdf?trk=public_post_comment-text&utm_source=openai#page=19",
+          "query": "Germany residential solar panels cost per kW vs small wind turbine cost per kW payback study 2023 2025"
+        },
+        {
+          "source_id": "S8",
+          "title": "Recent Facts about Photovoltaics in Germany",
+          "url": "https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/recent-facts-about-photovoltaics-in-germany.pdf?trk=public_post_comment-text&utm_source=openai#page=9",
+          "query": "Germany residential solar panels cost per kW vs small wind turbine cost per kW payback study 2023 2025"
+        }
+      ],
+      "error": ""
+    }
+  ],
+  "pending_question": null,
+  "report": {
+    "short_summary": "German homeowner rooftop PV is far cheaper per kW than small wind turbines in 2023\u20132025 evidence. Rooftop solar typically installs around \u20ac900\u2013\u20ac1,500/kWp and often pays back in roughly 8\u201315 years under assumptions of meaningful self-consumption and retail power offset, while small residential wind turbines are commonly around \u20ac3,000\u2013\u20ac10,000/kW and often take 15+ years, if they are economic at all, except at unusually windy sites.",
+    "markdown_report": "## Findings\n\n### Installed cost per kW\nFor German homeowner rooftop solar PV, the evidence consistently places installed cost in the low-thousands of euros per kW. A 2024 German cost reference cites typical residential rooftop PV costs of about \u20ac1,100\u2013\u20ac1,500 per kWp, with many market references clustering around \u20ac1,200\u2013\u20ac1,300/kWp; it also notes that average 5\u201310 kWp systems often total roughly \u20ac5,500\u2013\u20ac15,000. Fraunhofer ISE\u2019s 2024 cost study gives a broader but still similar benchmark for small rooftop PV systems below 30 kWp at about \u20ac1,000\u2013\u20ac2,000/kWp, while a more detailed operating-cost study used in Freiburg cites rooftop PV system costs in the 3\u201310 kWp range of about \u20ac900\u2013\u20ac1,300/kWp [S1] [S7] [S2].\n\nFor German residential small wind turbines, the available evidence shows a much higher capital cost. A recent German-language homeowner guide puts small wind turbines at roughly \u20ac3,000\u2013\u20ac10,000 per kW installed, with many practical examples clustering around \u20ac5,000/kW for a turnkey small wind system. Under that rule of thumb, a 5 kW home turbine can cost about \u20ac25,000\u2013\u20ac30,000 installed, and site-specific work such as tower, foundation, and permitting can increase the total further [S3].\n\nThe comparison is therefore stark: rooftop PV for homeowners is usually about one-fifth to one-third of the capital cost per kW of a small residential wind turbine, using the midpoints of the cited ranges [S1] [S3] [S7].\n\n### Incentives, tariffs, and support structure\nGermany\u2019s rooftop solar PV support in 2023\u20132025 is mainly the EEG feed-in tariff framework combined with self-consumption economics. Bundesnetzagentur\u2019s archived tariff tables show that the \u201canzulegender Wert\u201d for new rooftop PV installations was 5.97 ct/kWh for 2023 commissioned systems, 5.88 ct/kWh for systems commissioned from 1 January to 15 May 2024, and 7.35 ct/kWh for systems commissioned from 16 May to 31 December 2024 after Solar Package I changes. The tariff depends on commissioning date and system size [S4].\n\nFor homeowners, self-consumption is especially important because Germany eliminated the EEG levy on self-consumed electricity, and Bundesnetzagentur states that self-supply with surplus feed-in can occur without EEG surcharge. This means the main economic benefit of rooftop PV is often avoided retail electricity purchases, with feed-in remuneration as a secondary revenue stream for surplus generation [S5].\n\nFor small wind, the support picture is less straightforward. Germany\u2019s Renewable Energy Act framework can provide a guaranteed feed-in payment or market premium for renewable generators over a fixed support period, historically around 20 years, but larger wind projects have increasingly moved to auction-based support. Clean Energy Wire\u2019s 2023\u20132025 overview indicates that the EEG 2023 framework remained in force through 2024 and was approved by the European Commission through 31 December 2026, but it also notes that for residential or very small turbines the practical issue is whether the system qualifies for EEG remuneration and how it is classified, rather than a dedicated residential wind subsidy [S6].\n\n### Payback time\nFor rooftop solar PV, payback can be attractive when a meaningful share of output offsets retail power consumption. The Freiburg analysis notes German household electricity prices in 2024 were commonly around 25\u201336 ct/kWh, while feed-in compensation for small rooftop systems was around 8 ct/kWh; it also gives PV generation costs of roughly 6.3\u201310.6 ct/kWh in southern Germany and 8.7\u201314.4 ct/kWh in northern Germany. Those figures imply that self-consumed solar electricity can produce strong savings versus retail power prices, supporting payback periods often in the 8\u201315 year range without a battery, though actual results vary with roof quality, household load profile, system size, and financing [S2].\n\nThe evidence for residential small wind is much less favorable. German sources commonly describe long payback periods of 15+ years and emphasize that financial viability usually requires a very windy site, sufficient tower height, low turbulence, and high self-consumption. One guide explicitly frames small wind as economical only in special wind-rich locations, and another says a 5 kW system can take 15 or more years to amortize [S3].\n\n### Explicit payback assumptions used in the sources\nThe cited PV payback range is based on the following explicit economic logic: household electricity costs around 25\u201336 ct/kWh, rooftop PV feed-in around 8 ct/kWh, and PV generation costs roughly 6.3\u201314.4 ct/kWh depending on region and system conditions [S2]. The economics therefore depend heavily on the share of generation self-consumed rather than exported, which is why batteries or high daytime load can improve project value, though battery-inclusive payback is not quantified in the provided sources [S2] [S5].\n\nThe small-wind payback statements rest on the assumption of exceptional wind exposure. The source materials stress that a home turbine only becomes plausible at a very favorable site, with good hub height and minimal turbulence; absent those conditions, the system is generally not economical for a typical single-family home [S3].\n\n## Conclusions\n\nUsing 2023\u20132025 evidence, residential rooftop solar PV is clearly the better option for most German homeowners on both installed cost per kW and payback time [S1] [S2] [S7]. Typical rooftop PV costs of roughly \u20ac900\u2013\u20ac1,500/kWp are far below the roughly \u20ac3,000\u2013\u20ac10,000/kW seen for small residential wind turbines, and PV\u2019s economics are strengthened by self-consumption savings at retail electricity prices plus modest EEG feed-in remuneration for surplus power [S1] [S3] [S4] [S5].\n\nThe payback contrast is even more decisive. Rooftop PV is often cited around 8\u201315 years without batteries under reasonable self-consumption assumptions, whereas small wind is usually 15+ years and often not economical at all unless the home has unusually favorable wind conditions [S2] [S3].\n\nIn short, for a typical German homeowner in 2023\u20132025, rooftop solar PV offers substantially lower capital cost, clearer incentives, and materially faster payback than a small wind turbine [S1] [S2] [S3] [S4] [S5] [S6] [S7].\n\n## Assumptions\n- Installed cost ranges are compared using the midpoints and typical turnkey examples in the cited sources.\n- Payback time for PV is interpreted as a simple homeowner payback estimate rather than a full discounted cash flow model.\n- Small wind payback is treated as a typical case for detached homes, not as a best-case commercial site.\n\n## Limitations\n- The provided sources do not give a single standardized payback calculation for both technologies using identical assumptions.\n- The evidence for residential small wind in Germany is sparse and relies on guide-style sources rather than a robust 2023\u20132025 academic dataset.\n- Battery-inclusive PV payback is mentioned as important but not quantified in the supplied material.\n\n## Information gaps\n- A directly comparable 2023\u20132025 Germany-specific study for homeowner small wind turbine installed cost per kW and payback under the same assumptions as rooftop PV.\n- Quantified battery-inclusive payback ranges for German rooftop PV.\n- State-by-state incentive differences or local grants for residential wind or PV in Germany.\n- Exact feed-in tariff levels for small wind turbines treated as homeowner systems rather than general renewable generators.\n\n## Sources\n- [S1] [Solaranlage: Kosten & Finanzierung 2026 \\| co2online](<https://www.co2online.de/modernisieren-und-bauen/photovoltaik/kosten-und-finanzierung/?utm_source=openai>) \u2014 from search \"Germany residential solar PV installed cost per kW 2024 homeowners payback feed in tariff\"\n- [S7] [Study: Levelized Cost of Electricity- Renewable Energy Technologies](<https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/EN2024_ISE_Study_Levelized_Cost_of_Electricity_Renewable_Energy_Technologies.pdf?trk=public_post_comment-text&utm_source=openai#page=19>) \u2014 from search \"Germany residential solar panels cost per kW vs small wind turbine cost per kW payback study 2023 2025\"\n- [S2] [Sch\u00fctze ich mit einer PV-Anlage das Klima?](<https://www.freiburg.de/pb/site/Freiburg/get/params_E2072561225/1368258/1_Wirtschaftlichkeit_V8_Okt24_Web-barrierefrei.pdf?utm_source=openai#page=1>) \u2014 from search \"Germany residential solar PV installed cost per kW 2024 homeowners payback feed in tariff\"\n- [S3] [Windkraftanlage f\u00fcr privat: Lohnt sie sich zu Hause oder im Garten?](<https://www.adac.de/rund-ums-haus/energie/versorgung/windkraftanlage-privat/?utm_source=openai>) \u2014 from search \"Germany small wind turbine residential installed cost per kW 2024 homeowners payback\"\n- [S4] [Bundesnetzagentur - Archivierte EEG-Verg\u00fctungss\u00e4tze](<https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EEG_Foerderung/Archiv_VergSaetze/start.html?utm_source=openai>) \u2014 from search \"Germany solar PV feed in tariff 2023 2024 2025 residential self consumption incentives\"\n- [S5] [Bundesnetzagentur - Ehemalige EEG-Umlagepflichten und Leitf\u00e4den zur Eigenversorgung](<https://www.bundesnetzagentur.de/899824?utm_source=openai>) \u2014 from search \"Germany solar PV feed in tariff 2023 2024 2025 residential self consumption incentives\"\n- [S6] [Q&A: How will Germany support the expansion of renewables in future? \\| Clean Energy Wire](<https://www.cleanenergywire.org/factsheets/qa-how-will-germany-support-expansion-renewables-future?utm_source=openai>) \u2014 from search \"Germany small wind turbine incentives feed in tariff 2023 2024 2025 residential\"",
+    "follow_up_questions": [
+      "How do battery-inclusive payback periods change the PV comparison for German homes?",
+      "What are the permitting and noise-setback rules for residential small wind turbines in German states?",
+      "Are there regional differences in wind resources that could make small turbines viable in specific parts of Germany?",
+      "How do financing terms or loan subsidies affect homeowner payback for PV versus small wind?"
+    ],
+    "assumptions": [
+      "Installed cost ranges are compared using the midpoints and typical turnkey examples in the cited sources.",
+      "Payback time for PV is interpreted as a simple homeowner payback estimate rather than a full discounted cash flow model.",
+      "Small wind payback is treated as a typical case for detached homes, not as a best-case commercial site."
+    ],
+    "limitations": [
+      "The provided sources do not give a single standardized payback calculation for both technologies using identical assumptions.",
+      "The evidence for residential small wind in Germany is sparse and relies on guide-style sources rather than a robust 2023\u20132025 academic dataset.",
+      "Battery-inclusive PV payback is mentioned as important but not quantified in the supplied material."
+    ],
+    "information_gaps": [
+      "A directly comparable 2023\u20132025 Germany-specific study for homeowner small wind turbine installed cost per kW and payback under the same assumptions as rooftop PV.",
+      "Quantified battery-inclusive payback ranges for German rooftop PV.",
+      "State-by-state incentive differences or local grants for residential wind or PV in Germany.",
+      "Exact feed-in tariff levels for small wind turbines treated as homeowner systems rather than general renewable generators."
+    ]
+  },
+  "search_count": 5,
+  "question_rounds": 1,
+  "questions_asked": 1,
+  "history": [
+    {
+      "role": "user",
+      "content": "Compare the cost per kW and payback time of home solar panels vs small wind turbines in Germany, 2023\u20132025, for homeowners."
+    },
+    {
+      "arguments": "{\"reason\":\"The request is specific enough to plan a focused comparison of cost per kW and payback time for homeowners in Germany over 2023\u20132025.\",\"request_with_clarifications\":\"Compare home solar panels vs small wind turbines in Germany for homeowners, focusing on cost per kW and payback time using 2023\u20132025 evidence.\",\"constraints\":\"Scope: Germany only; audience: homeowners; technologies: residential solar PV and small wind turbines; metrics: cost per kW and payback time; time range: 2023\u20132025; include likely installed costs, incentives/tariffs if relevant, and note assumptions for payback calculations.\"}",
+      "call_id": "call_c03b4c42ac824e03b321bee012d9aa7d",
+      "name": "plan_research",
+      "type": "function_call",
+      "id": "fc_0eb3f93fc37e3fe5006b26a74495b887d0a6930eca3c6206ca",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_c03b4c42ac824e03b321bee012d9aa7d",
+      "output": "{\"plan_version\": 1, \"approved\": false, \"plan\": {\"research_question\": \"Compare residential solar PV and small wind turbines in Germany for homeowners, focusing on installed cost per kW and payback time using 2023\\u20132025 evidence, including likely incentives or tariffs and explicit payback assumptions.\", \"topics\": [\"Germany residential solar PV market costs in 2023\\u20132025\", \"Germany small wind turbine costs for homeowners in 2023\\u20132025\", \"Installed cost per kW comparison\", \"Payback time calculation assumptions\", \"German incentives, feed-in tariffs, and tax treatment affecting payback\", \"Homeowner suitability factors and typical system sizes\"], \"searches\": [{\"query\": \"Germany residential solar PV installed cost per kW 2024 homeowners payback feed in tariff\", \"reason\": \"Find current German home solar pricing and expected payback benchmarks from 2023\\u20132025 sources.\"}, {\"query\": \"Germany small wind turbine residential installed cost per kW 2024 homeowners payback\", \"reason\": \"Find installed cost and payback estimates for small wind systems aimed at homeowners in Germany.\"}, {\"query\": \"Germany solar PV feed in tariff 2023 2024 2025 residential self consumption incentives\", \"reason\": \"Identify incentives and tariff rules that affect solar payback calculations for German homeowners.\"}, {\"query\": \"Germany small wind turbine incentives feed in tariff 2023 2024 2025 residential\", \"reason\": \"Check whether any incentives or tariff structures apply to small wind and influence payback.\"}, {\"query\": \"Germany residential solar panels cost per kW vs small wind turbine cost per kW payback study 2023 2025\", \"reason\": \"Look for comparative studies or market analyses directly comparing the two technologies for homeowners.\"}]}}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{\"reason\":\"I have a focused plan and need approval before searching.\",\"kind\":\"plan_approval\",\"question_context\":\"The plan targets Germany homeowner costs and payback for solar PV vs small wind, with incentives and payback assumptions included.\",\"questions\":[\"Approve this plan, or would you like me to narrow or change it?\"],\"choices\":[\"Approve\",\"Change / narrow the plan\"]}",
+      "call_id": "call_snceTWIjAkvKmky4rS6bS0gk",
+      "name": "ask_user",
+      "type": "function_call",
+      "id": "fc_0eb3f93fc37e3fe5006b26a74bb3c487d0bd0f7ca7368855d4",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_snceTWIjAkvKmky4rS6bS0gk",
+      "output": "Question q1 sent to the user. Stop and wait for the answer.",
+      "type": "function_call_output"
+    },
+    {
+      "role": "user",
+      "content": "The user approved plan version 1."
+    },
+    {
+      "arguments": "{\"reason\":\"The approved plan covers Germany homeowner solar vs small wind costs and payback; now gathering sources for each topic.\",\"queries\":[\"Germany residential solar PV installed cost per kW 2024 homeowners payback feed in tariff\",\"Germany small wind turbine residential installed cost per kW 2024 homeowners payback\",\"Germany solar PV feed in tariff 2023 2024 2025 residential self consumption incentives\",\"Germany small wind turbine incentives feed in tariff 2023 2024 2025 residential\",\"Germany residential solar panels cost per kW vs small wind turbine cost per kW payback study 2023 2025\"]}",
+      "call_id": "call_Qh6uEcQAdec5gAXR8YnXNo0Z",
+      "name": "search_web",
+      "type": "function_call",
+      "id": "fc_0eb3f93fc37e3fe5006b26a756dacc87d082b5b6219488cb3e",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_Qh6uEcQAdec5gAXR8YnXNo0Z",
+      "output": "{\"results\": [{\"query\": \"Germany residential solar PV installed cost per kW 2024 homeowners payback feed in tariff\", \"status\": \"ok\", \"summary\": \"In Germany, 2024 residential rooftop solar PV typically cost about **\\u20ac1,100\\u2013\\u20ac1,500 per kWp installed** for an average home system, with many market references clustering around **\\u20ac1,200\\u2013\\u20ac1,300/kWp** before or after small variations for roof complexity and installer pricing. For a common 5\\u201310 kWp system, that implies roughly **\\u20ac5,500\\u2013\\u20ac15,000** total installed cost. Fraunhofer ISE\\u2019s 2024 analysis also indicates rooftop PV system costs in the 3\\u201310 kWp range around **\\u20ac900\\u2013\\u20ac1,300/kWp**, reinforcing that residential systems were generally well below utility-scale cost levels. ([co2online.de](https://www.co2online.de/modernisieren-und-bauen/photovoltaik/kosten-und-finanzierung/?utm_source=openai))\\n\\nPayback depends heavily on self-consumption, household electricity price, system size, and whether a battery is included. In 2024, German households commonly paid around **25\\u201336 ct/kWh** for electricity, while feed-in compensation for small rooftop systems was around **8 ct/kWh**; Bundesnetzagentur\\u2019s 2024 rooftop auction ceiling was **10.50 ct/kWh**, with actual auction clearing prices for building PV lower than that. Fraunhofer ISE estimated PV electricity generation costs for small systems at roughly **6.3\\u201310.6 ct/kWh in southern Germany** and **8.7\\u201314.4 ct/kWh in northern Germany**, suggesting payback periods can be attractive when a large share of output offsets retail power purchases. In practice, many homeowner payback estimates land around **8\\u201315 years** without a battery, but that range varies widely by usage and financing. ([freiburg.de](https://www.freiburg.de/pb/site/Freiburg/get/params_E2072561225/1368258/1_Wirtschaftlichkeit_V8_Okt24_Web-barrierefrei.pdf?utm_source=openai#page=1))\", \"sources\": [{\"source_id\": \"S1\", \"title\": \"Solaranlage: Kosten & Finanzierung 2026 | co2online\", \"url\": \"https://www.co2online.de/modernisieren-und-bauen/photovoltaik/kosten-und-finanzierung/?utm_source=openai\"}, {\"source_id\": \"S2\", \"title\": \"Sch\\u00fctze ich mit einer PV-Anlage das Klima?\", \"url\": \"https://www.freiburg.de/pb/site/Freiburg/get/params_E2072561225/1368258/1_Wirtschaftlichkeit_V8_Okt24_Web-barrierefrei.pdf?utm_source=openai#page=1\"}], \"error\": \"\"}, {\"query\": \"Germany small wind turbine residential installed cost per kW 2024 homeowners payback\", \"status\": \"ok\", \"summary\": \"For Germany, recent German-language sources put **residential small wind turbines** at roughly **\\u20ac3,000\\u2013\\u20ac10,000 per kW installed**, with many practical examples clustering around **\\u20ac5,000 per kW** for a turnkey small wind system. That means a typical **5 kW** home turbine is often quoted around **\\u20ac25,000\\u2013\\u20ac30,000** installed, though tower/foundation, permitting, and site-specific work can push costs higher. ([adac.de](https://www.adac.de/rund-ums-haus/energie/versorgung/windkraftanlage-privat/?utm_source=openai))\\n\\nPayback is highly site-dependent and usually only works at **very windy locations** with good tower height, low turbulence, and high self-consumption. German sources commonly say small residential wind systems often have **long payback periods of 15+ years**, and in many cases they are not economical for typical single-family homes unless the site is unusually favorable. One guide gives an example of **financial payback only at a wind-rich site**, while another says a 5 kW system can take **15 or more years** to amortize. ([adac.de](https://www.adac.de/rund-ums-haus/energie/versorgung/windkraftanlage-privat/?utm_source=openai))\", \"sources\": [{\"source_id\": \"S3\", \"title\": \"Windkraftanlage f\\u00fcr privat: Lohnt sie sich zu Hause oder im Garten?\", \"url\": \"https://www.adac.de/rund-ums-haus/energie/versorgung/windkraftanlage-privat/?utm_source=openai\"}], \"error\": \"\"}, {\"query\": \"Germany solar PV feed in tariff 2023 2024 2025 residential self consumption incentives\", \"status\": \"ok\", \"summary\": \"Germany\\u2019s residential solar PV support in 2023\\u20132025 is mainly governed by the EEG feed-in tariff system plus self-consumption rules. For small rooftop systems, the Bundesnetzagentur\\u2019s archived tariff tables show that the \\u201canzulegender Wert\\u201d for new installations changed over time: for 2023 in-service systems it was 5.97 ct/kWh; for systems commissioned from Jan. 1 to May 15, 2024 it was 5.88 ct/kWh; and for systems commissioned from May 16 to Dec. 31, 2024 it rose to 7.35 ct/kWh after the Solar Package I changes. The tariff level depends on commissioning date and system size, not just the calendar year. ([bundesnetzagentur.de](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EEG_Foerderung/Archiv_VergSaetze/start.html?utm_source=openai))\\n\\nFor homeowners, self-consumption is generally more attractive than exporting all power, because Germany has eliminated the former EEG levy on self-consumed electricity and the Bundesnetzagentur states that self-supply with surplus feed-in can be done without EEG surcharge. In practice, households can either consume most PV output onsite and sell only surplus, or opt for full feed-in where eligible. Solar Package I, effective May 16, 2024, also expanded support for municipal/tenant electricity and related rooftop arrangements, while the feed-in tariff remains the core incentive for exported electricity. ([bundesnetzagentur.de](https://www.bundesnetzagentur.de/899824?utm_source=openai))\", \"sources\": [{\"source_id\": \"S4\", \"title\": \"Bundesnetzagentur - Archivierte EEG-Verg\\u00fctungss\\u00e4tze\", \"url\": \"https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EEG_Foerderung/Archiv_VergSaetze/start.html?utm_source=openai\"}, {\"source_id\": \"S5\", \"title\": \"Bundesnetzagentur - Ehemalige EEG-Umlagepflichten und Leitf\\u00e4den zur Eigenversorgung\", \"url\": \"https://www.bundesnetzagentur.de/899824?utm_source=openai\"}], \"error\": \"\"}, {\"query\": \"Germany small wind turbine incentives feed in tariff 2023 2024 2025 residential\", \"status\": \"ok\", \"summary\": \"Germany\\u2019s support for small wind turbines is mostly tied to the Renewable Energy Act (EEG) framework, but it is not a simple \\u201csmall residential wind turbine feed-in tariff\\u201d system. Germany generally pays renewable generators a guaranteed feed-in payment or market premium for a fixed support period, historically around 20 years, and larger wind projects have increasingly shifted to auction-based support rather than fixed tariffs. For onshore wind, the current support mechanism under EEG 2023 remained in force through 2024, with the European Commission approving the EEG 2023 framework through 31 December 2026. ([cleanenergywire.org](https://www.cleanenergywire.org/factsheets/qa-how-will-germany-support-expansion-renewables-future?utm_source=openai))\\n\\nFor residential or very small turbines, the practical picture is more limited: they are usually treated differently from utility-scale wind farms, and incentives depend on installation size, grid connection, and whether the system is treated as self-consumption, direct marketing, or an EEG-supported plant. Germany\\u2019s 2025 policy discussions focused more on changing support for renewables at times of negative power prices, with small systems often carved out from those restrictions. If you are looking at a home-scale turbine for 2023\\u20132025, the key issue is usually not a special \\u201cresidential wind subsidy,\\u201d but whether the turbine qualifies for EEG remuneration and local permitting rules. ([cleanenergywire.org](https://www.cleanenergywire.org/factsheets/qa-how-will-germany-support-expansion-renewables-future?utm_source=openai))\", \"sources\": [{\"source_id\": \"S6\", \"title\": \"Q&A: How will Germany support the expansion of renewables in future? | Clean Energy Wire\", \"url\": \"https://www.cleanenergywire.org/factsheets/qa-how-will-germany-support-expansion-renewables-future?utm_source=openai\"}], \"error\": \"\"}, {\"query\": \"Germany residential solar panels cost per kW vs small wind turbine cost per kW payback study 2023 2025\", \"status\": \"ok\", \"summary\": \"Fraunhofer ISE\\u2019s 2024 German cost study is the most useful benchmark here. It estimates **small rooftop PV systems (<30 kWp)** at about **1,000\\u20132,000 EUR/kWp** in Germany, with corresponding LCOE of **6.3\\u201310.6 ct/kWh in southern Germany** and **8.7\\u201314.4 ct/kWh in northern Germany**. The same study gives **onshore wind** at roughly **1,300\\u20131,900 EUR/kW** and LCOE of **4.3\\u20139.2 ct/kWh**, but that is for utility-scale onshore wind, not residential small wind turbines. ([ise.fraunhofer.de](https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/EN2024_ISE_Study_Levelized_Cost_of_Electricity_Renewable_Energy_Technologies.pdf?trk=public_post_comment-text&utm_source=openai#page=19))\\n\\nFor **residential small wind turbines**, high-quality Germany-specific cost-per-kW and payback studies are much harder to find, and the economics are usually much worse than rooftop PV because small wind has lower capacity factors, higher siting constraints, and more variable output. In contrast, PV prices for German rooftop systems have continued to fall; Fraunhofer\\u2019s 2025 \\u201cRecent Facts about Photovoltaics in Germany\\u201d notes rooftop system prices for 10\\u2013100 kWp and shows continued cost declines through 2023. For a practical Germany 2023\\u20132025 comparison, the literature strongly favors rooftop solar over small wind for typical homes, with payback usually far more favorable for PV than for small turbines. ([ise.fraunhofer.de](https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/recent-facts-about-photovoltaics-in-germany.pdf?trk=public_post_comment-text&utm_source=openai#page=9))\", \"sources\": [{\"source_id\": \"S7\", \"title\": \"Study: Levelized Cost of Electricity- Renewable Energy Technologies\", \"url\": \"https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/EN2024_ISE_Study_Levelized_Cost_of_Electricity_Renewable_Energy_Technologies.pdf?trk=public_post_comment-text&utm_source=openai#page=19\"}, {\"source_id\": \"S8\", \"title\": \"Recent Facts about Photovoltaics in Germany\", \"url\": \"https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/recent-facts-about-photovoltaics-in-germany.pdf?trk=public_post_comment-text&utm_source=openai#page=9\"}], \"error\": \"\"}], \"next_step\": \"Before write_report, ask a 'direction' question only if the user must choose: the results split into directions and the user's goal needs one focus they have not given, the scope is still unclear given what was found, or the user left a choice open for later. Do not ask if the request already says what to cover or compare, or if sources only disagree on facts (report the uncertainty instead).\"}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{\"reason\":\"We have enough information for the requested Germany homeowner comparison: solar PV has clear cost and payback benchmarks, while small wind appears much more expensive and site-dependent, with no unresolved user choice needed.\"}",
+      "call_id": "call_jHBPFAb9LbD9fkQhAJaY14zA",
+      "name": "write_report",
+      "type": "function_call",
+      "id": "fc_0eb3f93fc37e3fe5006b26a763c20887d0b2fba7b3f5dd5902",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_jHBPFAb9LbD9fkQhAJaY14zA",
+      "output": "{\"short_summary\": \"German homeowner rooftop PV is far cheaper per kW than small wind turbines in 2023\\u20132025 evidence. Rooftop solar typically installs around \\u20ac900\\u2013\\u20ac1,500/kWp and often pays back in roughly 8\\u201315 years under assumptions of meaningful self-consumption and retail power offset, while small residential wind turbines are commonly around \\u20ac3,000\\u2013\\u20ac10,000/kW and often take 15+ years, if they are economic at all, except at unusually windy sites.\", \"follow_up_questions\": [\"How do battery-inclusive payback periods change the PV comparison for German homes?\", \"What are the permitting and noise-setback rules for residential small wind turbines in German states?\", \"Are there regional differences in wind resources that could make small turbines viable in specific parts of Germany?\", \"How do financing terms or loan subsidies affect homeowner payback for PV versus small wind?\"]}",
+      "type": "function_call_output"
+    },
+    {
+      "id": "msg_0eb3f93fc37e3fe5006b26a7727ac487d09298f866b18a5178",
+      "content": [
+        {
+          "annotations": [],
+          "text": "German homeowner rooftop solar is much cheaper per kW and usually pays back much faster than small wind turbines in Germany.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "final_answer"
+    }
+  ],
+  "status": "done",
+  "status_message": "",
+  "current_step": ""
+}

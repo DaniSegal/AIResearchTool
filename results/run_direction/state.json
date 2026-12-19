@@ -1,0 +1,353 @@
+{
+  "research_id": "r-551c0a",
+  "original_request": "Research how companies use AI agents in customer service. I'm not sure yet which area matters most to me, so show me what exists first and then I'll pick one area to go deeper.",
+  "updated_request": "Research how companies use AI agents in customer service. The user wants a broad first-pass overview of what exists, then will choose one area to go deeper on.",
+  "answers": [
+    {
+      "question_id": "q1",
+      "questions": [
+        "Approve this plan, or should I narrow it before searching?"
+      ],
+      "answer": "Approved plan version 1",
+      "action": "approve_plan"
+    },
+    {
+      "question_id": "q2",
+      "questions": [
+        "Which area matters most to you?"
+      ],
+      "answer": "Business benefits and ROI",
+      "action": "answer"
+    }
+  ],
+  "plan": {
+    "research_question": "What are the main current, real-world ways companies use AI agents in customer service, and what examples, benefits, risks, and implementation patterns characterize each category?",
+    "topics": [
+      "Major categories of AI agents in customer service",
+      "Real-world company examples across industries",
+      "Customer service tasks AI agents handle end to end",
+      "Benefits and measurable outcomes companies report",
+      "Risks, limitations, and customer experience concerns",
+      "Implementation patterns, tooling, and operating models"
+    ],
+    "searches": [
+      {
+        "query": "current company examples AI agents customer service virtual agents support automation",
+        "reason": "Find broad, recent examples of how companies are using AI agents in customer service today."
+      },
+      {
+        "query": "AI agents customer service use cases chatbot voice agent email agent help desk company examples",
+        "reason": "Surface the main categories of customer service AI agents and the tasks they handle."
+      },
+      {
+        "query": "companies report benefits of AI agents in customer support case study resolution time cost satisfaction",
+        "reason": "Identify reported business benefits and measurable outcomes from real implementations."
+      },
+      {
+        "query": "customer service AI agents risks limitations hallucinations escalation customer experience company implementation",
+        "reason": "Collect common risks, failure modes, and customer experience concerns in practice."
+      },
+      {
+        "query": "AI agent customer service implementation patterns human handoff workflow orchestration knowledge base company",
+        "reason": "Understand common implementation patterns such as escalation, orchestration, and knowledge integration."
+      }
+    ]
+  },
+  "plan_version": 1,
+  "approved_plan_version": 1,
+  "findings": [
+    {
+      "query": "current company examples AI agents customer service virtual agents support automation",
+      "status": "ok",
+      "summary": "Current company examples of AI agents in customer service and support automation include Klarna, which has said its AI support agent handles two-thirds of customer chats; Best Buy, which uses a gen-AI virtual assistant across support channels; and ServiceNow, whose Virtual Agent is widely used for IT service workflows and employee support. ([kreability.com](https://www.kreability.com/blog/ai-agent-examples?utm_source=openai))\n\nOther recent examples include Virgin Media O2, Singtel, SoftBank Corp., and Sutter Health, all cited as using AI agents for customer-facing support tasks such as broadband fault queries, product and service information, and chronic disease management. Companies like Lightspeed Commerce and DPD are also used as examples of support automation, with reported gains in resolution rates, faster response times, and reduced manual workload. ([sierra.ai](https://sierra.ai/learn/companies-using-ai-agents-for-customer-service?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S1",
+          "title": "12 AI Agent Examples Running in Production | Kreability",
+          "url": "https://www.kreability.com/blog/ai-agent-examples?utm_source=openai",
+          "query": "current company examples AI agents customer service virtual agents support automation"
+        },
+        {
+          "source_id": "S2",
+          "title": "Companies using AI agents for customer service: 15 examples | Sierra",
+          "url": "https://sierra.ai/learn/companies-using-ai-agents-for-customer-service?utm_source=openai",
+          "query": "current company examples AI agents customer service virtual agents support automation"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "AI agents customer service use cases chatbot voice agent email agent help desk company examples",
+      "status": "ok",
+      "summary": "AI agents in customer service are being used across chat, voice, email, and help desk workflows to handle repetitive inquiries, verify customers, retrieve account or order information, and route complex cases to human agents. Common use cases include order status, billing questions, password resets, refunds, appointment booking, troubleshooting, and proactive outreach. Companies often combine automation with human handoff so the AI resolves simple issues and escalates edge cases. ([zendesk.com](https://www.zendesk.com/blog/ai/chatbots/ai-chatbot-use-cases/?utm_source=openai))\n\nReal-world examples include Zendesk customers like Dunlop Sports and Lush using AI agents for repetitive support questions; Sierra citing Singtel, SoftBank, Virgin Media O2, and Luxury Escapes using AI assistants or voice agents; and Cognigy examples such as Bosch, Toyota, and Henkel deploying agents across chat and voice to reduce support load and improve resolution speed. Other examples highlighted in industry writeups include Swiggy, Deutsche Telekom, and Klarna, showing how AI customer service is expanding from web chat into phone and omnichannel support. ([sierra.ai](https://sierra.ai/learn/companies-using-ai-agents-for-customer-service?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S3",
+          "title": "AI chatbot use cases for customer service",
+          "url": "https://www.zendesk.com/blog/ai/chatbots/ai-chatbot-use-cases/?utm_source=openai",
+          "query": "AI agents customer service use cases chatbot voice agent email agent help desk company examples"
+        },
+        {
+          "source_id": "S4",
+          "title": "Companies using AI agents for customer service: 15 examples | Sierra",
+          "url": "https://sierra.ai/learn/companies-using-ai-agents-for-customer-service?utm_source=openai",
+          "query": "AI agents customer service use cases chatbot voice agent email agent help desk company examples"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "companies report benefits of AI agents in customer support case study resolution time cost satisfaction",
+      "status": "ok",
+      "summary": "Companies reporting benefits from AI agents in customer support consistently point to three outcomes: faster resolution, lower cost, and better customer experience. In case studies and analyst reports, AI agents have been used to handle routine inquiries, gather customer information before handoff, automate case updates, and deflect lower-tier requests, which reduces manual work for human reps and shortens average handle time or time to resolution. Examples include Forrester/Salesforce, Microsoft, Zendesk, and AWS case studies, which describe faster workflows, fewer inbound requests, and improved operational efficiency. ([tei.forrester.com](https://tei.forrester.com/go/salesforce/agentforce/?utm_source=openai))\n\nReported business impacts often include measurable savings and higher satisfaction. McKinsey cites a utility customer-operations case where AI agents cut average cost per call by about 50% and raised customer satisfaction by six percentage points. Other case studies report near two-minute reductions in interaction time, fewer escalations, and improved CSAT after AI automation or agent-assist tools were introduced. The common pattern is that AI agents do not just deflect tickets; when integrated into case management and knowledge workflows, they can reduce cost per contact while improving consistency and speed. ([mckinsey.com](https://www.mckinsey.com/~/media/mckinsey/mckinsey%20global%20institute/our%20research/agents%20robots%20and%20us%20skill%20partnerships%20in%20the%20age%20of%20ai/agents-robots-and-us-skill-partnerships-in-the-age-of-ai.pdf?utm_source=openai#page=47))",
+      "sources": [
+        {
+          "source_id": "S5",
+          "title": "The Total Economic Impact\u2122 Of Agentforce For Customer Service",
+          "url": "https://tei.forrester.com/go/salesforce/agentforce/?utm_source=openai",
+          "query": "companies report benefits of AI agents in customer support case study resolution time cost satisfaction"
+        },
+        {
+          "source_id": "S6",
+          "title": "Customer operations case: AI agents improved customer experience and reduced cost per call",
+          "url": "https://www.mckinsey.com/~/media/mckinsey/mckinsey%20global%20institute/our%20research/agents%20robots%20and%20us%20skill%20partnerships%20in%20the%20age%20of%20ai/agents-robots-and-us-skill-partnerships-in-the-age-of-ai.pdf?utm_source=openai#page=47",
+          "query": "companies report benefits of AI agents in customer support case study resolution time cost satisfaction"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "customer service AI agents risks limitations hallucinations escalation customer experience company implementation",
+      "status": "ok",
+      "summary": "Customer service AI agents can improve speed, self-service, and consistency, but the main risks are hallucinations, bad policy answers, prompt-injection or unauthorized actions, and poor handling of edge cases or emotionally sensitive customers. Guidance from Microsoft, Zendesk, IBM, and industry analyses also stresses that AI can create compliance, financial, and reputational risk if it makes unsupported claims, overreaches its scope, or is deployed without strong oversight and governance. ([learn.microsoft.com](https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/transparency-note-real-time-voice-agents?utm_source=openai))\n\nThe biggest customer-experience failure mode is weak escalation: customers get trapped in loops, cannot easily reach a human, or receive responses that sound confident but are wrong. Sources recommend clear escalation triggers, reliable human handoff paths, disclosure that customers are talking to AI, and ongoing monitoring of resolution rates, complaints, and satisfaction metrics. Companies are generally advised to start with narrow use cases, test in a proof of concept, and expand only after the system reliably meets quality and safety targets. ([learn.microsoft.com](https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/transparency-note-real-time-voice-agents?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S7",
+          "title": "Transparency note for real-time agents in Dynamics 365 Contact Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/transparency-note-real-time-voice-agents?utm_source=openai",
+          "query": "customer service AI agents risks limitations hallucinations escalation customer experience company implementation"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "AI agent customer service implementation patterns human handoff workflow orchestration knowledge base company",
+      "status": "ok",
+      "summary": "Common implementation patterns for AI customer service agents center on three layers: knowledge retrieval, workflow orchestration, and human handoff. Vendors and architecture guides describe agents that answer from approved knowledge bases, pull customer and case data from CRM/ticketing systems, and execute bounded workflows such as status checks, refunds, scheduling, or case creation. The most effective designs keep the agent inside a broader orchestrated process rather than treating it as a standalone chatbot, so the AI can intake a request, gather data, apply rules, and either resolve the issue or escalate it with full context. ([mckinsey.com](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rewiring-customer-experience-for-the-agentic-era?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nA strong human-handoff workflow typically uses confidence thresholds, topic-based guardrails, or compliance/vulnerability triggers to transfer the interaction to a person. Best practices emphasize passing the entire case package\u2014conversation history, detected intent, extracted entities, retrieved knowledge, completed steps, and the reason for escalation\u2014so the human agent does not repeat work or ask the customer to restate details. Organizations are also advised to test routing and handoff logic thoroughly, monitor knowledge gaps, and keep humans involved in governance for policy-sensitive or high-stakes cases. ([scnsoft.com](https://www.scnsoft.com/artificial-intelligence/customer-service?utm_source=openai))",
+      "sources": [
+        {
+          "source_id": "S8",
+          "title": "Rewiring customer experience for the agentic era",
+          "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rewiring-customer-experience-for-the-agentic-era?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai",
+          "query": "AI agent customer service implementation patterns human handoff workflow orchestration knowledge base company"
+        },
+        {
+          "source_id": "S9",
+          "title": "Artificial Intelligence for Customer Service",
+          "url": "https://www.scnsoft.com/artificial-intelligence/customer-service?utm_source=openai",
+          "query": "AI agent customer service implementation patterns human handoff workflow orchestration knowledge base company"
+        }
+      ],
+      "error": ""
+    }
+  ],
+  "pending_question": null,
+  "report": {
+    "short_summary": "Companies are using AI agents in customer service mainly in four ways: self-service chat/voice support, omnichannel support automation, agent-assist and workflow automation, and hybrid human-handoff service models. The strongest real-world benefits are faster resolution, lower cost per contact, and improved consistency, while the biggest risks are wrong answers, unsafe actions, and poor escalation design [S1]-[S9].",
+    "markdown_report": "## Findings\n\nCurrent company use of AI agents in customer service clusters into a few practical categories. The most visible is customer self-service through chat or voice, where agents answer repetitive questions, verify customers, retrieve account or order information, and resolve routine issues such as order status, billing, refunds, password resets, appointment booking, and troubleshooting [S3]. Real-world examples include Klarna, which has said its AI support agent handles two-thirds of customer chats; Best Buy, which uses a gen-AI virtual assistant across support channels; and ServiceNow, whose Virtual Agent is widely used for IT service workflows and employee support [S1]. Other cited examples include Virgin Media O2, Singtel, SoftBank Corp., and Sutter Health for customer-facing support tasks, plus Lightspeed Commerce and DPD for support automation gains [S2].\n\nA second category is omnichannel support automation, where AI agents extend beyond website chat into voice and other service channels. Examples cited in industry writeups include Singtel, SoftBank, Virgin Media O2, Luxury Escapes, Swiggy, Deutsche Telekom, and Klarna, showing the shift from simple chatbot-style interactions toward phone and broader omnichannel support [S4]. This pattern matters because it reflects companies using AI not only to deflect chats, but to absorb service demand across channels where customers already seek help. The common operational design is to use the AI for first response, collect context, and either resolve simple cases or prepare a better handoff for more complex ones [S3], [S4].\n\nA third category is agent-assist and workflow automation inside support operations. In these deployments, AI agents do not only talk to customers; they also help the company\u2019s own service teams by gathering information, updating cases, automating status checks, and reducing manual workload [S5], [S6]. The sources describe common workflow tasks such as case creation, case updates, pulling information from CRM or ticketing systems, and executing bounded actions like scheduling or refunds [S8]. This is important for ROI because it reduces effort per contact even when a human agent still handles the final resolution [S5], [S6].\n\nA fourth category is hybrid service with human handoff. In this model, AI handles the front end of the interaction, but the system is explicitly designed to escalate when confidence is low, the issue is sensitive, or policy/compliance rules require a person [S7], [S8], [S9]. The implementation guidance emphasizes passing full context to the human agent, including conversation history, extracted details, retrieved knowledge, completed steps, and the reason for escalation, so the customer does not have to repeat themselves [S9]. This \u201cAI first, human when needed\u201d pattern appears repeatedly across vendor and case-study material as the preferred enterprise design [S3], [S8], [S9].\n\nThe main business benefits reported across these categories are faster resolution, lower cost, and better customer experience [S5], [S6]. Companies cite shorter handling times, fewer escalations, reduced manual workload, and higher consistency in responses [S5], [S6]. One cited utility case found AI agents cut average cost per call by about 50% and raised customer satisfaction by six percentage points [S6]. Other case studies report near two-minute reductions in interaction time, fewer inbound requests, and improved operational efficiency after AI automation or agent-assist tools were introduced [S5], [S6]. For a business focused on ROI, the strongest pattern is that value grows when AI is embedded in case management and knowledge workflows rather than used only as a standalone chat interface [S5], [S8].\n\nThe main risks are also consistent across the sources. Hallucinations or unsupported answers can create compliance, financial, and reputational exposure, especially when the AI goes beyond approved knowledge or gives confident but wrong advice [S7]. Another risk is unauthorized or overreaching actions if the system is not tightly scoped and governed [S7]. The most damaging customer-experience failure mode is weak escalation design: customers get trapped in loops, cannot reach a human, or are forced to repeat information after a handoff [S7], [S9]. Sources also stress prompt-injection and the need for monitoring, disclosure, and governance, particularly for high-stakes or policy-sensitive interactions [S7], [S9].\n\nImplementation patterns that characterize successful deployments are fairly consistent. First, the AI should be grounded in approved knowledge bases and connected to enterprise systems such as CRM, ticketing, or case management so it can retrieve accurate context and perform bounded actions [S8], [S9]. Second, the agent should operate inside an orchestrated workflow rather than as a free-form chatbot; this means it can intake a request, gather data, apply rules, and either resolve the issue or escalate with context [S8]. Third, strong human-handoff design is essential: use confidence thresholds, topic-based guardrails, or compliance triggers, and transfer the full interaction package to the human agent [S9]. Fourth, companies are advised to start with narrow use cases, run proofs of concept, monitor quality and safety metrics, and expand only after the system is reliable [S7].\n\n## Conclusions\n\nThe current real-world use of AI agents in customer service is best understood as a spectrum from simple self-service to deeply integrated operational automation. The most common deployments are chat and voice assistants for repetitive support questions, omnichannel virtual agents, internal workflow automation, and hybrid systems that escalate to humans when needed [S1]-[S4], [S8], [S9].\n\nFor companies optimizing for business benefits and ROI, the clearest value comes from combining three things: automation of high-volume routine work, integration with customer-data systems, and disciplined human handoff. That combination is what produces the strongest reported gains in cost, speed, and satisfaction while reducing the main risks of bad answers, unsafe actions, and broken escalation paths [S5]-[S9].\n\n## Assumptions\n- The user wants a business-oriented synthesis rather than a technical deep dive.\n- The cited company examples are representative of current market practice rather than an exhaustive list.\n\n## Limitations\n- The findings rely on source summaries rather than full primary case-study documents.\n- The evidence provided does not include standardized apples-to-apples ROI comparisons across vendors or industries.\n\n## Information gaps\n- Exact implementation details for each named company, such as model architecture, rollout scope, and staffing changes.\n- Independent verification of the claimed metrics for every company example.\n- Comparative evidence on which customer-service AI agent category delivers the highest ROI by industry.\n\n## Sources\n- [S3] [AI chatbot use cases for customer service](<https://www.zendesk.com/blog/ai/chatbots/ai-chatbot-use-cases/?utm_source=openai>) \u2014 from search \"AI agents customer service use cases chatbot voice agent email agent help desk company examples\"\n- [S1] [12 AI Agent Examples Running in Production \\| Kreability](<https://www.kreability.com/blog/ai-agent-examples?utm_source=openai>) \u2014 from search \"current company examples AI agents customer service virtual agents support automation\"\n- [S2] [Companies using AI agents for customer service: 15 examples \\| Sierra](<https://sierra.ai/learn/companies-using-ai-agents-for-customer-service?utm_source=openai>) \u2014 from search \"current company examples AI agents customer service virtual agents support automation\"\n- [S4] [Companies using AI agents for customer service: 15 examples \\| Sierra](<https://sierra.ai/learn/companies-using-ai-agents-for-customer-service?utm_source=openai>) \u2014 from search \"AI agents customer service use cases chatbot voice agent email agent help desk company examples\"\n- [S5] [The Total Economic Impact\u2122 Of Agentforce For Customer Service](<https://tei.forrester.com/go/salesforce/agentforce/?utm_source=openai>) \u2014 from search \"companies report benefits of AI agents in customer support case study resolution time cost satisfaction\"\n- [S6] [Customer operations case: AI agents improved customer experience and reduced cost per call](<https://www.mckinsey.com/~/media/mckinsey/mckinsey%20global%20institute/our%20research/agents%20robots%20and%20us%20skill%20partnerships%20in%20the%20age%20of%20ai/agents-robots-and-us-skill-partnerships-in-the-age-of-ai.pdf?utm_source=openai#page=47>) \u2014 from search \"companies report benefits of AI agents in customer support case study resolution time cost satisfaction\"\n- [S8] [Rewiring customer experience for the agentic era](<https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rewiring-customer-experience-for-the-agentic-era?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai>) \u2014 from search \"AI agent customer service implementation patterns human handoff workflow orchestration knowledge base company\"\n- [S7] [Transparency note for real-time agents in Dynamics 365 Contact Center \\| Microsoft Learn](<https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/transparency-note-real-time-voice-agents?utm_source=openai>) \u2014 from search \"customer service AI agents risks limitations hallucinations escalation customer experience company implementation\"\n- [S9] [Artificial Intelligence for Customer Service](<https://www.scnsoft.com/artificial-intelligence/customer-service?utm_source=openai>) \u2014 from search \"AI agent customer service implementation patterns human handoff workflow orchestration knowledge base company\"",
+    "follow_up_questions": [
+      "Which industries show the highest ROI from AI customer-service agents: retail, telecom, banking, or healthcare?",
+      "What deployment metrics best predict successful customer-service agent ROI over 6\u201312 months?",
+      "How do companies compare fully automated support bots versus agent-assist tools in cost savings and CSAT impact?",
+      "What governance and compliance controls are most important for customer-service AI agents in regulated industries?"
+    ],
+    "assumptions": [
+      "The user wants a business-oriented synthesis rather than a technical deep dive.",
+      "The cited company examples are representative of current market practice rather than an exhaustive list."
+    ],
+    "limitations": [
+      "The findings rely on source summaries rather than full primary case-study documents.",
+      "The evidence provided does not include standardized apples-to-apples ROI comparisons across vendors or industries."
+    ],
+    "information_gaps": [
+      "Exact implementation details for each named company, such as model architecture, rollout scope, and staffing changes.",
+      "Independent verification of the claimed metrics for every company example.",
+      "Comparative evidence on which customer-service AI agent category delivers the highest ROI by industry."
+    ]
+  },
+  "search_count": 5,
+  "question_rounds": 2,
+  "questions_asked": 2,
+  "history": [
+    {
+      "role": "user",
+      "content": "Research how companies use AI agents in customer service. I'm not sure yet which area matters most to me, so show me what exists first and then I'll pick one area to go deeper."
+    },
+    {
+      "id": "msg_00075f40f1a5189a006b26a795f1bc87d0ab6ed7648a735278",
+      "content": [
+        {
+          "annotations": [],
+          "text": "I\u2019ll map the landscape first, then you can choose a slice to go deeper on.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "commentary"
+    },
+    {
+      "arguments": "{\"reason\":\"User wants an initial landscape scan of how companies use AI agents in customer service, with later narrowing after seeing what exists.\",\"request_with_clarifications\":\"Research how companies use AI agents in customer service. The user wants a broad first-pass overview of what exists, then will choose one area to go deeper on.\",\"constraints\":\"Focus on current, real-world company use cases and categories of AI agents in customer service. Do not narrow to one sub-area yet; surface the main types of uses, examples, benefits, risks, and implementation patterns if available.\"}",
+      "call_id": "call_401aea1a4d504a60a2beb6abcb17b87a",
+      "name": "plan_research",
+      "type": "function_call",
+      "id": "fc_00075f40f1a5189a006b26a79629f487d0b884e58d65343be2",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_401aea1a4d504a60a2beb6abcb17b87a",
+      "output": "{\"plan_version\": 1, \"approved\": false, \"plan\": {\"research_question\": \"What are the main current, real-world ways companies use AI agents in customer service, and what examples, benefits, risks, and implementation patterns characterize each category?\", \"topics\": [\"Major categories of AI agents in customer service\", \"Real-world company examples across industries\", \"Customer service tasks AI agents handle end to end\", \"Benefits and measurable outcomes companies report\", \"Risks, limitations, and customer experience concerns\", \"Implementation patterns, tooling, and operating models\"], \"searches\": [{\"query\": \"current company examples AI agents customer service virtual agents support automation\", \"reason\": \"Find broad, recent examples of how companies are using AI agents in customer service today.\"}, {\"query\": \"AI agents customer service use cases chatbot voice agent email agent help desk company examples\", \"reason\": \"Surface the main categories of customer service AI agents and the tasks they handle.\"}, {\"query\": \"companies report benefits of AI agents in customer support case study resolution time cost satisfaction\", \"reason\": \"Identify reported business benefits and measurable outcomes from real implementations.\"}, {\"query\": \"customer service AI agents risks limitations hallucinations escalation customer experience company implementation\", \"reason\": \"Collect common risks, failure modes, and customer experience concerns in practice.\"}, {\"query\": \"AI agent customer service implementation patterns human handoff workflow orchestration knowledge base company\", \"reason\": \"Understand common implementation patterns such as escalation, orchestration, and knowledge integration.\"}]}}",
+      "type": "function_call_output"
+    },
+    {
+      "id": "msg_00075f40f1a5189a006b26a79d392487d0928308d5e7c69937",
+      "content": [
+        {
+          "annotations": [],
+          "text": "I\u2019ve drafted a broad first-pass plan; please approve it or tell me if you want it narrowed before I search.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "commentary"
+    },
+    {
+      "arguments": "{\"reason\":\"Need approval before running the planned searches.\",\"kind\":\"plan_approval\",\"question_context\":\"This plan keeps the scope broad so we can map the main ways companies use AI agents in customer service before narrowing down.\",\"questions\":[\"Approve this plan, or should I narrow it before searching?\"],\"choices\":[\"Approve\",\"Narrow the plan\"]}",
+      "call_id": "call_Sa2HeO4Ok6ZENRt1uXmTdyzW",
+      "name": "ask_user",
+      "type": "function_call",
+      "id": "fc_00075f40f1a5189a006b26a79d735087d0a91a8d88ffb8cfb0",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_Sa2HeO4Ok6ZENRt1uXmTdyzW",
+      "output": "Question q1 sent to the user. Stop and wait for the answer.",
+      "type": "function_call_output"
+    },
+    {
+      "role": "user",
+      "content": "The user approved plan version 1."
+    },
+    {
+      "id": "msg_00075f40f1a5189a006b26a7d7f80087d0b92f637aa9e46803",
+      "content": [
+        {
+          "annotations": [],
+          "text": "Approved plan received; I\u2019m starting the searches now.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "commentary"
+    },
+    {
+      "arguments": "{\"reason\":\"Run the approved broad landscape searches on company use of AI agents in customer service.\",\"queries\":[\"current company examples AI agents customer service virtual agents support automation\",\"AI agents customer service use cases chatbot voice agent email agent help desk company examples\",\"companies report benefits of AI agents in customer support case study resolution time cost satisfaction\",\"customer service AI agents risks limitations hallucinations escalation customer experience company implementation\",\"AI agent customer service implementation patterns human handoff workflow orchestration knowledge base company\"]}",
+      "call_id": "call_K0kfTLzB9bbB0oNmEwqRXurh",
+      "name": "search_web",
+      "type": "function_call",
+      "id": "fc_00075f40f1a5189a006b26a7d81a0887d0806c6043e000c258",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_K0kfTLzB9bbB0oNmEwqRXurh",
+      "output": "{\"results\": [{\"query\": \"current company examples AI agents customer service virtual agents support automation\", \"status\": \"ok\", \"summary\": \"Current company examples of AI agents in customer service and support automation include Klarna, which has said its AI support agent handles two-thirds of customer chats; Best Buy, which uses a gen-AI virtual assistant across support channels; and ServiceNow, whose Virtual Agent is widely used for IT service workflows and employee support. ([kreability.com](https://www.kreability.com/blog/ai-agent-examples?utm_source=openai))\\n\\nOther recent examples include Virgin Media O2, Singtel, SoftBank Corp., and Sutter Health, all cited as using AI agents for customer-facing support tasks such as broadband fault queries, product and service information, and chronic disease management. Companies like Lightspeed Commerce and DPD are also used as examples of support automation, with reported gains in resolution rates, faster response times, and reduced manual workload. ([sierra.ai](https://sierra.ai/learn/companies-using-ai-agents-for-customer-service?utm_source=openai))\", \"sources\": [{\"source_id\": \"S1\", \"title\": \"12 AI Agent Examples Running in Production | Kreability\", \"url\": \"https://www.kreability.com/blog/ai-agent-examples?utm_source=openai\"}, {\"source_id\": \"S2\", \"title\": \"Companies using AI agents for customer service: 15 examples | Sierra\", \"url\": \"https://sierra.ai/learn/companies-using-ai-agents-for-customer-service?utm_source=openai\"}], \"error\": \"\"}, {\"query\": \"AI agents customer service use cases chatbot voice agent email agent help desk company examples\", \"status\": \"ok\", \"summary\": \"AI agents in customer service are being used across chat, voice, email, and help desk workflows to handle repetitive inquiries, verify customers, retrieve account or order information, and route complex cases to human agents. Common use cases include order status, billing questions, password resets, refunds, appointment booking, troubleshooting, and proactive outreach. Companies often combine automation with human handoff so the AI resolves simple issues and escalates edge cases. ([zendesk.com](https://www.zendesk.com/blog/ai/chatbots/ai-chatbot-use-cases/?utm_source=openai))\\n\\nReal-world examples include Zendesk customers like Dunlop Sports and Lush using AI agents for repetitive support questions; Sierra citing Singtel, SoftBank, Virgin Media O2, and Luxury Escapes using AI assistants or voice agents; and Cognigy examples such as Bosch, Toyota, and Henkel deploying agents across chat and voice to reduce support load and improve resolution speed. Other examples highlighted in industry writeups include Swiggy, Deutsche Telekom, and Klarna, showing how AI customer service is expanding from web chat into phone and omnichannel support. ([sierra.ai](https://sierra.ai/learn/companies-using-ai-agents-for-customer-service?utm_source=openai))\", \"sources\": [{\"source_id\": \"S3\", \"title\": \"AI chatbot use cases for customer service\", \"url\": \"https://www.zendesk.com/blog/ai/chatbots/ai-chatbot-use-cases/?utm_source=openai\"}, {\"source_id\": \"S4\", \"title\": \"Companies using AI agents for customer service: 15 examples | Sierra\", \"url\": \"https://sierra.ai/learn/companies-using-ai-agents-for-customer-service?utm_source=openai\"}], \"error\": \"\"}, {\"query\": \"companies report benefits of AI agents in customer support case study resolution time cost satisfaction\", \"status\": \"ok\", \"summary\": \"Companies reporting benefits from AI agents in customer support consistently point to three outcomes: faster resolution, lower cost, and better customer experience. In case studies and analyst reports, AI agents have been used to handle routine inquiries, gather customer information before handoff, automate case updates, and deflect lower-tier requests, which reduces manual work for human reps and shortens average handle time or time to resolution. Examples include Forrester/Salesforce, Microsoft, Zendesk, and AWS case studies, which describe faster workflows, fewer inbound requests, and improved operational efficiency. ([tei.forrester.com](https://tei.forrester.com/go/salesforce/agentforce/?utm_source=openai))\\n\\nReported business impacts often include measurable savings and higher satisfaction. McKinsey cites a utility customer-operations case where AI agents cut average cost per call by about 50% and raised customer satisfaction by six percentage points. Other case studies report near two-minute reductions in interaction time, fewer escalations, and improved CSAT after AI automation or agent-assist tools were introduced. The common pattern is that AI agents do not just deflect tickets; when integrated into case management and knowledge workflows, they can reduce cost per contact while improving consistency and speed. ([mckinsey.com](https://www.mckinsey.com/~/media/mckinsey/mckinsey%20global%20institute/our%20research/agents%20robots%20and%20us%20skill%20partnerships%20in%20the%20age%20of%20ai/agents-robots-and-us-skill-partnerships-in-the-age-of-ai.pdf?utm_source=openai#page=47))\", \"sources\": [{\"source_id\": \"S5\", \"title\": \"The Total Economic Impact\\u2122 Of Agentforce For Customer Service\", \"url\": \"https://tei.forrester.com/go/salesforce/agentforce/?utm_source=openai\"}, {\"source_id\": \"S6\", \"title\": \"Customer operations case: AI agents improved customer experience and reduced cost per call\", \"url\": \"https://www.mckinsey.com/~/media/mckinsey/mckinsey%20global%20institute/our%20research/agents%20robots%20and%20us%20skill%20partnerships%20in%20the%20age%20of%20ai/agents-robots-and-us-skill-partnerships-in-the-age-of-ai.pdf?utm_source=openai#page=47\"}], \"error\": \"\"}, {\"query\": \"customer service AI agents risks limitations hallucinations escalation customer experience company implementation\", \"status\": \"ok\", \"summary\": \"Customer service AI agents can improve speed, self-service, and consistency, but the main risks are hallucinations, bad policy answers, prompt-injection or unauthorized actions, and poor handling of edge cases or emotionally sensitive customers. Guidance from Microsoft, Zendesk, IBM, and industry analyses also stresses that AI can create compliance, financial, and reputational risk if it makes unsupported claims, overreaches its scope, or is deployed without strong oversight and governance. ([learn.microsoft.com](https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/transparency-note-real-time-voice-agents?utm_source=openai))\\n\\nThe biggest customer-experience failure mode is weak escalation: customers get trapped in loops, cannot easily reach a human, or receive responses that sound confident but are wrong. Sources recommend clear escalation triggers, reliable human handoff paths, disclosure that customers are talking to AI, and ongoing monitoring of resolution rates, complaints, and satisfaction metrics. Companies are generally advised to start with narrow use cases, test in a proof of concept, and expand only after the system reliably meets quality and safety targets. ([learn.microsoft.com](https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/transparency-note-real-time-voice-agents?utm_source=openai))\", \"sources\": [{\"source_id\": \"S7\", \"title\": \"Transparency note for real-time agents in Dynamics 365 Contact Center | Microsoft Learn\", \"url\": \"https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/transparency-note-real-time-voice-agents?utm_source=openai\"}], \"error\": \"\"}, {\"query\": \"AI agent customer service implementation patterns human handoff workflow orchestration knowledge base company\", \"status\": \"ok\", \"summary\": \"Common implementation patterns for AI customer service agents center on three layers: knowledge retrieval, workflow orchestration, and human handoff. Vendors and architecture guides describe agents that answer from approved knowledge bases, pull customer and case data from CRM/ticketing systems, and execute bounded workflows such as status checks, refunds, scheduling, or case creation. The most effective designs keep the agent inside a broader orchestrated process rather than treating it as a standalone chatbot, so the AI can intake a request, gather data, apply rules, and either resolve the issue or escalate it with full context. ([mckinsey.com](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rewiring-customer-experience-for-the-agentic-era?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\\n\\nA strong human-handoff workflow typically uses confidence thresholds, topic-based guardrails, or compliance/vulnerability triggers to transfer the interaction to a person. Best practices emphasize passing the entire case package\\u2014conversation history, detected intent, extracted entities, retrieved knowledge, completed steps, and the reason for escalation\\u2014so the human agent does not repeat work or ask the customer to restate details. Organizations are also advised to test routing and handoff logic thoroughly, monitor knowledge gaps, and keep humans involved in governance for policy-sensitive or high-stakes cases. ([scnsoft.com](https://www.scnsoft.com/artificial-intelligence/customer-service?utm_source=openai))\", \"sources\": [{\"source_id\": \"S8\", \"title\": \"Rewiring customer experience for the agentic era\", \"url\": \"https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rewiring-customer-experience-for-the-agentic-era?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai\"}, {\"source_id\": \"S9\", \"title\": \"Artificial Intelligence for Customer Service\", \"url\": \"https://www.scnsoft.com/artificial-intelligence/customer-service?utm_source=openai\"}], \"error\": \"\"}], \"next_step\": \"Before write_report, ask a 'direction' question only if the user must choose: the results split into directions and the user's goal needs one focus they have not given, the scope is still unclear given what was found, or the user left a choice open for later. Do not ask if the request already says what to cover or compare, or if sources only disagree on facts (report the uncertainty instead).\"}",
+      "type": "function_call_output"
+    },
+    {
+      "id": "msg_00075f40f1a5189a006b26a7e1760487d0b831e3d0eaa80be9",
+      "content": [
+        {
+          "annotations": [],
+          "text": "I found the main landscape, and there are a few natural directions to go deeper on.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "commentary"
+    },
+    {
+      "arguments": "{\"reason\":\"The search results split into a few clear directions, so I need the user's preference before writing the report.\",\"kind\":\"direction\",\"question_context\":\"We found broad use across chat, voice, help desk automation, plus implementation patterns, benefits, and risks. Which angle should I go deeper on next?\",\"questions\":[\"Which area matters most to you?\"],\"choices\":[\"Use cases and examples\",\"Business benefits and ROI\",\"Risks, governance, and safety\",\"Implementation patterns and tooling\"]}",
+      "call_id": "call_CtGHWdrqh9apXeuzBpWTmFii",
+      "name": "ask_user",
+      "type": "function_call",
+      "id": "fc_00075f40f1a5189a006b26a7e1ab3087d09bc6cf8ec11652aa",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_CtGHWdrqh9apXeuzBpWTmFii",
+      "output": "Question q2 sent to the user. Stop and wait for the answer.",
+      "type": "function_call_output"
+    },
+    {
+      "role": "user",
+      "content": "Answer to q2: Business benefits and ROI"
+    },
+    {
+      "id": "msg_00075f40f1a5189a006b26a809c67c87d0bd543d0099073b7c",
+      "content": [
+        {
+          "annotations": [],
+          "text": "The user chose business benefits and ROI, so I\u2019ll produce the report focused on that angle.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "commentary"
+    },
+    {
+      "arguments": "{\"reason\":\"The user selected business benefits and ROI, so I will synthesize the findings around measurable outcomes, value drivers, and the main caveats.\"}",
+      "call_id": "call_nmapjdUTuSjS14zIaBJuvSnT",
+      "name": "write_report",
+      "type": "function_call",
+      "id": "fc_00075f40f1a5189a006b26a809ef4487d0969192b26b516197",
+      "status": "completed"
+    },
+    {
+      "call_id": "call_nmapjdUTuSjS14zIaBJuvSnT",
+      "output": "{\"short_summary\": \"Companies are using AI agents in customer service mainly in four ways: self-service chat/voice support, omnichannel support automation, agent-assist and workflow automation, and hybrid human-handoff service models. The strongest real-world benefits are faster resolution, lower cost per contact, and improved consistency, while the biggest risks are wrong answers, unsafe actions, and poor escalation design [S1]-[S9].\", \"follow_up_questions\": [\"Which industries show the highest ROI from AI customer-service agents: retail, telecom, banking, or healthcare?\", \"What deployment metrics best predict successful customer-service agent ROI over 6\\u201312 months?\", \"How do companies compare fully automated support bots versus agent-assist tools in cost savings and CSAT impact?\", \"What governance and compliance controls are most important for customer-service AI agents in regulated industries?\"]}",
+      "type": "function_call_output"
+    },
+    {
+      "id": "msg_00075f40f1a5189a006b26a81699d087d099beecc517d5f537",
+      "content": [
+        {
+          "annotations": [],
+          "text": "Companies are using AI agents in customer service mainly for self-service chat/voice support, omnichannel automation, agent-assist, and hybrid human-handoff models, with the clearest ROI coming from lower cost per contact, faster resolution, and more consistent service.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "final_answer"
+    }
+  ],
+  "status": "done",
+  "status_message": "",
+  "current_step": ""
+}
