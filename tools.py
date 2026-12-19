@@ -37,6 +37,7 @@ def refusal(research: ResearchState, needs_approved_plan: bool = False) -> str |
 
 
 def finish(research: ResearchState, tool_name: str, reason: str, tool_input: dict, output: str) -> str:
+    research.current_step = ""
     succeeded = not output.startswith(("REFUSED:", "ERROR:"))
     log_tool_call(research, tool_name, reason, tool_input, output, succeeded)
     return output
@@ -73,12 +74,14 @@ async def plan_research(
     tool_input = {"request_with_clarifications": request_with_clarifications, "constraints": constraints}
     output = refusal(research)
     if not output:
+        research.current_step = "Planning the research"
         try:
             plan = await planner.make_plan(build_planner_input(research, request_with_clarifications, constraints))
         except Exception as problem:
             return finish(research, "plan_research", reason, tool_input, f"ERROR: planner failed: {problem}")
         research.plan = plan
         research.plan_version += 1
+        tool_input["plan"] = plan.model_dump()  # so the screen can show every version from the log
         research.updated_request = request_with_clarifications
         output = json.dumps(
             {"plan_version": research.plan_version, "approved": False, "plan": plan.model_dump()}
@@ -114,6 +117,7 @@ async def search_web(research: ResearchState, reason: str, queries: list[str]) -
     if not output and len(queries) > remaining:
         output = f"REFUSED: search limit reached; {remaining} searches remain."
     if not output:
+        research.current_step = f"Searching the web · {len(queries)} queries"
         results = await asyncio.gather(*(searcher.run_search(query) for query in queries))
         for result in results:
             add_finding(research, result)
@@ -128,6 +132,7 @@ async def write_report(research: ResearchState, reason: str) -> str:
     if not output and not has_good_findings:
         output = "REFUSED: no successful search results to write from."
     if not output:
+        research.current_step = "Writing the report"
         try:
             research.report = await writer.write_report(build_writer_input(research))
         except Exception as problem:
@@ -163,7 +168,7 @@ def ask_user(
     if not output:
         try:
             question = Question(
-                question_id=research.next_question_id(),
+                question_id=research.upcoming_question_id(),
                 kind=kind,
                 context=question_context,
                 questions=questions,
@@ -172,6 +177,8 @@ def ask_user(
         except ValidationError as problem:
             output = f"ERROR: {problem.errors()[0]['msg']}"
     if not output:
+        research.count_question_asked()
+        tool_input["question_id"] = question.question_id
         research.pending_question = question
         research.question_rounds += 1
         research.status = Status.waiting

@@ -90,9 +90,20 @@ def test_all_sources_flattens_findings():
 
 def test_question_id_is_never_reused():
     research = ResearchStore().create("x")
-    assert research.next_question_id() == "q1"
+    assert research.upcoming_question_id() == "q1"
+    assert research.upcoming_question_id() == "q1"  # asking for it does not use it up
+    research.count_question_asked()
     research.pending_question = None  # q1 dropped without an answer
-    assert research.next_question_id() == "q2"
+    assert research.upcoming_question_id() == "q2"
+
+
+def test_visible_step_shows_thinking_only_while_working():
+    research = ResearchStore().create("x")
+    assert research.visible_step() == "Thinking"
+    research.current_step = "Writing the report"
+    assert research.visible_step() == "Writing the report"
+    research.status = Status.waiting
+    assert research.visible_step() == ""
 
 
 def test_history_accepts_arbitrary_dicts():

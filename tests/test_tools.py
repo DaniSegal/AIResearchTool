@@ -87,6 +87,19 @@ async def test_source_ids_unique_across_batch(approved):
     assert ids == ["S1", "S2", "S3", "S4"]
 
 
+def test_invalid_question_does_not_use_up_a_question_id(research):
+    ask(research, questions=("a?", "b?", "c?", "d?"))
+    assert research.questions_asked == 0
+    ask(research)
+    assert research.pending_question.question_id == "q1"
+
+
+def test_ask_user_log_line_carries_the_question_id(research):
+    ask(research)
+    line = [l for l in read_tool_log(research.research_id) if l["tool"] == "ask_user"][-1]
+    assert line["input"]["question_id"] == "q1"
+
+
 def test_ask_user_too_many_questions(research):
     assert ask(research, ["1?", "2?", "3?", "4?"]).startswith("ERROR")
     assert research.question_rounds == 0 and research.pending_question is None
@@ -158,3 +171,30 @@ async def test_planner_crash_is_logged_as_error(research, monkeypatch):
 def test_plan_approval_question_needs_a_plan(research):
     output = tools.ask_user(research, "why", QuestionKind.plan_approval, "ctx", ["ok?"], [])
     assert output.startswith("REFUSED") and research.pending_question is None
+
+
+async def test_current_step_is_set_for_planning_and_writing(approved, monkeypatch):
+    steps = []
+
+    async def watching_plan(request_text):
+        steps.append(approved.current_step)
+        return FAKE_PLAN
+
+    async def watching_report(report_input):
+        steps.append(approved.current_step)
+        return FAKE_REPORT
+
+    monkeypatch.setattr(planner, "make_plan", watching_plan)
+    monkeypatch.setattr(writer, "write_report", watching_report)
+    await tools.plan_research(approved, "why", "req", "none")
+    assert approved.current_step == ""
+    approved.plan_version = approved.approved_plan_version = 2
+    await tools.search_web(approved, "why", ["a"])
+    await tools.write_report(approved, "why")
+    assert steps == ["Planning the research", "Writing the report"] and approved.current_step == ""
+
+
+async def test_refusal_does_not_set_current_step(research):
+    await tools.search_web(research, "why", ["a"])
+    assert research.current_step == ""
+    assert read_tool_log("r-test")[-1]["actor"] == "manager"

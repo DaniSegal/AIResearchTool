@@ -38,6 +38,7 @@ class ResearchState(BaseModel):
     history: list[dict] = []  # the SDK conversation input list
     status: Status = Status.working
     status_message: str = ""
+    current_step: str = ""  # what the manager is doing right now, for the screen
 
     def is_plan_approved(self) -> bool:
         return self.plan is not None and self.approved_plan_version == self.plan_version
@@ -45,9 +46,16 @@ class ResearchState(BaseModel):
     def all_sources(self) -> list[Source]:
         return [source for finding in self.findings for source in finding.sources]
 
-    def next_question_id(self) -> str:
+    def upcoming_question_id(self) -> str:
+        return f"q{self.questions_asked + 1}"
+
+    def count_question_asked(self) -> None:  # called only after the question is valid
         self.questions_asked += 1
-        return f"q{self.questions_asked}"
+
+    def visible_step(self) -> str:
+        if self.status != Status.working:
+            return ""
+        return self.current_step or "Thinking"
 
     def next_source_id(self) -> str:
         return f"S{len(self.all_sources()) + 1}"

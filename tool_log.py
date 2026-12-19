@@ -12,17 +12,12 @@ def log_path(research_id: str) -> Path:
     return Path(config.LOG_FOLDER) / f"{research_id}.jsonl"
 
 
-def log_tool_call(
-    research: ResearchState,
-    tool_name: str,
-    reason: str,
-    tool_input: dict,
-    output_summary: str,
-    succeeded: bool,
-) -> None:
+def write_line(research: ResearchState, actor: str, tool: str, reason: str, tool_input: dict,
+               output_summary: str, succeeded: bool) -> None:
     line = {
         "time": datetime.now().isoformat(timespec="seconds"),
-        "tool": tool_name,
+        "actor": actor,  # "manager" or "user"
+        "tool": tool,
         "reason": reason,
         "input": tool_input,
         "output_summary": output_summary[:200],
@@ -37,6 +32,22 @@ def log_tool_call(
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("a", encoding="utf-8") as file:
         file.write(json.dumps(line) + "\n")
+
+
+def log_tool_call(
+    research: ResearchState,
+    tool_name: str,
+    reason: str,
+    tool_input: dict,
+    output_summary: str,
+    succeeded: bool,
+) -> None:
+    write_line(research, "manager", tool_name, reason, tool_input, output_summary, succeeded)
+
+
+def log_user_action(research: ResearchState, action: str, detail: str, question_id: str = "") -> None:
+    tool_input = {"detail": detail, **({"question_id": question_id} if question_id else {})}
+    write_line(research, "user", action, "", tool_input, "", True)
 
 
 def read_tool_log(research_id: str) -> list[dict]:
