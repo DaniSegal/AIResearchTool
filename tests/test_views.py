@@ -39,6 +39,7 @@ def test_question_text_shows_plan_approval():
     text = views.question_text(research)
     for piece in ("q1", "Plan approval", "Please check", "1. Approve?", "2. Change anything?", "yes, no"):
         assert piece in text
+    assert "solar cost" in text  # the stored plan's queries are shown, not only the manager's summary
 
 
 def test_plan_text_shows_version_and_approval():

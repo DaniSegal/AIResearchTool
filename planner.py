@@ -9,6 +9,7 @@ INSTRUCTIONS = f"""
 You plan web research. From the research request and any user clarifications or
 constraints in the input, write the updated research question, the main topics, and
 exactly {config.PLANNED_SEARCHES} web searches, each with a short reason.
+Write each search as plain words, without site: or OR operators.
 """
 
 planner_agent = Agent(

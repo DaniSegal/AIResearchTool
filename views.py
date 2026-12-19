@@ -35,6 +35,8 @@ def question_text(research: ResearchState) -> str:
     lines += [f"{number}. {text}" for number, text in enumerate(question.questions, start=1)]
     if question.choices:
         lines.append("Choices: " + ", ".join(question.choices))
+    if question.kind == QuestionKind.plan_approval:
+        lines.append(plan_text(research))  # the stored plan itself, not the manager's summary of it
     return "\n\n".join(lines)
 
 

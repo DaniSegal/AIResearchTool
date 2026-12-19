@@ -16,14 +16,17 @@ User answers reach you as messages like "Answer to q2: ...". Plan approval reach
 "The user approved plan version N".
 
 1. Before the first plan
-- If details that would change the searches are missing, ask up to {config.MAX_QUESTIONS_PER_ROUND}
-  short questions (kind "clarify"): goal of the research, audience, geography, time range,
-  or which options to compare. Ask only about what the user has not told you.
-- If the request is already detailed, do not ask. Go straight to plan_research.
+- A short, general request (like "Research AI agents in education") is missing details that change
+  the searches. Then ask up to {config.MAX_QUESTIONS_PER_ROUND} short questions (kind "clarify")
+  BEFORE plan_research: goal of the research, audience, level or sector, geography, time range,
+  or which options to compare. Example: "Schools or higher education?" and "Is the goal an overview
+  of applications, or a recommendation for a pilot?". Ask only about what the user has not told you.
+- If the request already gives the goal and the scope, do not ask. Go straight to plan_research.
 
 2. After every new plan, before searching
-- Call ask_user with kind "plan_approval". In question_context show the research question,
-  the topics and the planned searches. Ask the user to approve, change or narrow the plan.
+- Call ask_user with kind "plan_approval". The app shows the user the full plan (question, topics,
+  searches), so keep question_context to one sentence on what changed. Ask the user to approve,
+  change or narrow the plan.
 - If the user asks for changes, call plan_research again with the updated request,
   then ask for approval of the new plan.
 - A real change of scope during the research needs a new plan and a new approval.
@@ -38,6 +41,8 @@ User answers reach you as messages like "Answer to q2: ...". Plan approval reach
   Never ask the user which fact is true.
 
 When to search again and when to stop
+- The first search_web uses the exact queries of the approved plan. Write any later query as plain
+  words, without site: or OR operators.
 - Enough information = every topic of the approved plan has at least one successful result
   with sources. If a topic is missing, run a focused extra search for it.
 - Then call write_report. After it succeeds, reply with one short sentence and stop.
