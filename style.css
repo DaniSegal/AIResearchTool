@@ -11,6 +11,9 @@
 #left-column { flex: 0 0 var(--left-width) !important; border-right: 1px solid var(--line); }
 #right-column { flex: 0 0 var(--right-width) !important; border-left: 1px solid var(--line); }
 #layout.left-closed #left-column, #layout.right-closed #right-column { display: none !important; }
+/* never wrap into a hidden second column when the log opens; the log scrolls inside the column */
+#left-column, #right-column { flex-wrap: nowrap !important; }
+#left-column > *, #right-column > * { flex: none !important; }
 #center-column { position: relative; min-width: 0 !important; padding: 0 24px !important; }
 #center { max-width: 800px; width: 100%; margin: 0 auto; padding-top: 44px; }
 #layout.left-closed #center, #layout.right-closed #center { max-width: 900px; }
