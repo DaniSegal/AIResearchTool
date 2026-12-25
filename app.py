@@ -2,6 +2,7 @@
 
 import asyncio
 import logging
+import warnings
 from pathlib import Path
 
 import gradio as gr
@@ -12,6 +13,9 @@ from engine import RejectedAction, ResearchEngine
 from state import Status
 from store import ResearchStore
 from tool_log import read_tool_log
+
+# Gradio 6.14 uses a renamed Starlette status name on every queue call; the warning is harmless noise.
+warnings.filterwarnings("ignore", message=".*HTTP_422_UNPROCESSABLE_ENTITY.*")
 
 store = ResearchStore()
 engine = ResearchEngine(store)
