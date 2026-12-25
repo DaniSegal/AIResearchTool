@@ -4,10 +4,12 @@ A deep research assistant. A manager AI agent plans, searches the web and writes
 It asks the user clarifying questions at key moments, truly pauses while waiting, and resumes the same
 research after each answer.
 
-AI Engineering course, Assignment 2. Built on the Lab 4 Deep Research app: its planner, search and
+Built on the Lab 4 Deep Research app: its planner, search and
 writer agents are reused as tools of a manager agent.
 
 ## How it works
+
+![Architecture](docs/architecture.png)
 
 - **The manager decides the order.** It has 4 tools: `plan_research`, `search_web`, `write_report` and
   `ask_user`, and it picks the next tool itself. The code only keeps the state and enforces the rules.
@@ -15,6 +17,9 @@ writer agents are reused as tools of a manager agent.
   approve it. After the first findings, only if the user must choose a direction.
 - **Pause and resume.** `ask_user` stops the run. The answer is added to the saved conversation, and the
   same manager runs again from that point.
+- **One research = one conversation.** Its `research_id` identifies both. The state keeps the original and
+  updated request, questions and answers, the plan and its approved version, findings and sources, the open
+  question, the report and the counters (`state.py`).
 - **Rules in code.** No search before the plan is approved. Limits on searches, question rounds and steps.
   Report sources come only from URLs the search really returned.
 
